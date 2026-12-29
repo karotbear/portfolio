@@ -2,7 +2,7 @@
 
 Product design portfolio. Plain HTML, CSS and JavaScript: no build step and nothing to install.
 
-**Live site:** https://karotbear.github.io/karen-yu-portfolio/
+**Live site:** https://karotbear.github.io/portfolio/
 
 ## Structure
 
