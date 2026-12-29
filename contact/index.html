@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Karen Yu</title>
+    <meta name="description" content="Get in touch with Karen Yu." />
+    <meta property="og:title" content="Contact | Karen Yu" />
+    <meta property="og:description" content="Get in touch with Karen Yu." />
+    <meta name="theme-color" content="#111111" />
+    <link rel="icon" href="../images/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@500;600&display=swap"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/buttons.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/divider.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+    <script src="../js/contact-form.js" defer></script>
+    <script src="../js/local-links.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="../" aria-label="Karen Yu, home">
+          <img src="../images/brand/logo-small.svg" width="46" height="38" alt="" />
+          <span>Karen Yu</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="../work/">Work</a>
+          <a href="../about-me/">About</a>
+          <a href="../contact/" aria-current="page">Contact</a>
+          <a
+            href="https://drive.google.com/open?id=1lSj0Nf6ep8uuYMej1a2ssYiflfjgw2LE"
+            target="_blank"
+            rel="noopener"
+            >Resume<span class="visually-hidden"> (opens in new tab)</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap contact">
+        <div>
+          <h1>Let’s work together</h1>
+          <p>
+            Send a message here, or email me directly at
+            <a href="mailto:contact@karen-yu.com">contact@karen-yu.com</a>.
+          </p>
+          <img
+            src="../images/brand/star-cluster.svg"
+            width="132"
+            height="165"
+            alt=""
+            class="cluster"
+          />
+        </div>
+        <form
+          id="contact"
+          novalidate
+          action="https://docs.google.com/forms/d/e/1FAIpQLSdl0uSg2Z2g6tCt67mXdJmP3saFNPd02fXWDjDwIZ_Kh5t5aQ/formResponse"
+          method="POST"
+          target="gform_sink"
+        >
+          <div class="field">
+            <label for="name">Full name</label
+            ><input
+              id="name"
+              name="entry.893424188"
+              autocomplete="name"
+              required
+              aria-describedby="name-error"
+            />
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label
+            ><input
+              id="email"
+              name="entry.391391025"
+              type="email"
+              autocomplete="email"
+              required
+              aria-describedby="email-error"
+            />
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="company">Company <span>(optional)</span></label
+            ><input id="company" name="entry.1497693145" autocomplete="organization" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone number <span>(optional)</span></label
+            ><input id="phone" name="entry.1173567384" type="tel" autocomplete="tel" />
+          </div>
+          <div class="field full">
+            <label for="message">Message</label
+            ><textarea
+              id="message"
+              name="entry.1221606051"
+              rows="7"
+              required
+              aria-describedby="message-error"
+            ></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <div class="full send">
+            <button class="btn primary" id="send" type="submit">Send message</button>
+            <p id="status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <iframe name="gform_sink" id="gform_sink" hidden title="Form submission"></iframe>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <a class="wordmark" href="../" aria-label="Karen Yu, home"
+            ><img src="../images/brand/wordmark.svg" width="240" height="24" alt=""
+          /></a>
+          <p>Product designer based in Los Angeles, CA</p>
+        </div>
+        <nav aria-label="Footer">
+          <a href="../work/">Work</a>
+          <a href="../about-me/">About</a>
+          <a href="../contact/">Contact</a>
+        </nav>
+        <div class="follow">
+          <p>Follow me</p>
+          <nav aria-label="Social and email">
+            <a
+              href="https://www.linkedin.com/in/karenyuart/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn (opens in new tab)"
+              title="LinkedIn"
+              ><img src="../images/brand/icon-linkedin.svg" width="24" height="24" alt=""
+            /></a>
+            <a
+              href="https://www.instagram.com/karart.land/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram (opens in new tab)"
+              title="Instagram"
+              ><img src="../images/brand/icon-instagram.svg" width="24" height="24" alt=""
+            /></a>
+            <a href="mailto:contact@karen-yu.com" aria-label="Email" title="Email"
+              ><img src="../images/brand/icon-email.svg" width="24" height="24" alt=""
+            /></a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

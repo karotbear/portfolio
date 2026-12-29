@@ -1,0 +1,29 @@
+/* About page. */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 88px);
+  align-items: center;
+  padding: 72px 0 0;
+}
+
+.about h1 {
+  margin-bottom: 28px;
+}
+
+.about p {
+  max-width: 56ch;
+}
+
+.plate {
+  background: linear-gradient(135deg, #87ab49 20%, #a7b9ec 85%);
+  border-radius: 6px;
+  padding: 9% 10%;
+}
+
+@media (max-width: 860px) {
+  .about {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

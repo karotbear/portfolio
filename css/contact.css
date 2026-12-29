@@ -1,0 +1,103 @@
+/* Contact page and form. */
+
+.contact {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: clamp(40px, 7vw, 104px);
+  padding: 72px 0 0;
+}
+
+.contact h1 {
+  margin-bottom: 24px;
+}
+
+.cluster {
+  width: 132px;
+  margin-top: 48px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.full {
+  grid-column: 1/-1;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+label span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+input,
+textarea {
+  width: 100%;
+  font: 400 1rem/1.5 var(--sans);
+  color: var(--text);
+  background: var(--raise);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+
+textarea {
+  resize: vertical;
+  display: block;
+}
+
+[aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+.error {
+  color: var(--error);
+  font-size: 0.875rem;
+  margin: 8px 0 0;
+}
+
+.error:empty {
+  display: none;
+}
+
+.send {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.send p {
+  margin: 0;
+}
+
+[aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+@media (max-width: 860px) {
+  .contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

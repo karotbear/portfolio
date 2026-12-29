@@ -1,0 +1,79 @@
+/* Footer and social icons. */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  margin-top: 96px;
+  padding: 56px 0 64px;
+  font-size: 0.95rem;
+}
+
+.site-footer .wrap {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 40px clamp(40px, 8vw, 112px);
+}
+
+.wordmark {
+  display: block;
+  color: var(--text);
+  width: 240px;
+  margin-bottom: 16px;
+}
+
+.site-footer p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.site-footer nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.site-footer nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-footer nav a:hover {
+  text-decoration: underline;
+}
+
+.site-footer .follow p {
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.site-footer .follow nav {
+  flex-direction: row;
+  gap: 12px;
+}
+
+.site-footer .follow a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--bg);
+  transition: background 0.2s;
+}
+
+.site-footer .follow a:hover {
+  background: var(--green-hover);
+  color: var(--bg);
+}
+
+.follow img {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 640px) {
+  .site-footer .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

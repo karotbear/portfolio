@@ -1,0 +1,125 @@
+/* Case study images, captions and image rows. */
+
+figure {
+  margin: 40px 0;
+}
+
+.shot {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+button.shot {
+  cursor: zoom-in;
+}
+
+.shot img {
+  margin-inline: auto;
+  border-radius: 6px;
+}
+
+.content > section > figure:not(.tall) .shot img {
+  width: 100%;
+}
+
+.tall .shot img {
+  max-height: 720px;
+  width: auto;
+  margin-inline: 0;
+}
+
+.shot img.solid {
+  border: 1px solid var(--line);
+}
+
+figcaption,
+.note {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  margin-top: 12px;
+  max-width: 68ch;
+}
+
+.note strong {
+  color: var(--text);
+}
+
+.note.under {
+  margin-top: -20px;
+}
+
+.row {
+  display: grid;
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.row.cols-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.row.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.row.cols-5 {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.row.mixed {
+  gap: 48px;
+  align-items: start;
+}
+
+.row figure {
+  margin: 0 0 24px;
+}
+
+.row h3 {
+  margin: 32px 0 8px;
+  font-size: 1.15rem;
+}
+
+.row.mixed > div > h3:first-child {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.row .tall .shot img {
+  max-height: 620px;
+}
+
+.row.cols-5 .tall .shot img {
+  max-height: none;
+  width: 100%;
+}
+
+@media (max-width: 860px) {
+  .row.mixed {
+    grid-template-columns: 1fr;
+  }
+
+  .row.cols-5 {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .row.cols-5 > div {
+    flex: 0 0 46%;
+  }
+}
+
+@media (max-width: 640px) {
+  .row.cols-2,
+  .row.cols-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

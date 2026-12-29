@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TraceSkin case study | Karen Yu</title>
+    <meta
+      name="description"
+      content="A mobile app concept for people who struggle to remember skincare routine order, track product freshness, and recall when their skin changed."
+    />
+    <meta property="og:title" content="TraceSkin case study | Karen Yu" />
+    <meta
+      property="og:description"
+      content="A mobile app concept for people who struggle to remember skincare routine order, track product freshness, and recall when their skin changed."
+    />
+    <meta name="theme-color" content="#111111" />
+    <link rel="icon" href="../../images/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@500;600&display=swap"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/buttons.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/footer.css" />
+    <link rel="stylesheet" href="../../css/divider.css" />
+    <link rel="stylesheet" href="../../css/facts.css" />
+    <link rel="stylesheet" href="../../css/case-study.css" />
+    <link rel="stylesheet" href="../../css/figures.css" />
+    <link rel="stylesheet" href="../../css/image-zoom.css" />
+    <link rel="stylesheet" href="../../css/call-to-action.css" />
+    <script src="../../js/table-of-contents.js" defer></script>
+    <script src="../../js/image-zoom.js" defer></script>
+    <script src="../../js/local-links.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="../../" aria-label="Karen Yu, home">
+          <img src="../../images/brand/logo-small.svg" width="46" height="38" alt="" />
+          <span>Karen Yu</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="../../work/" aria-current="page">Work</a>
+          <a href="../../about-me/">About</a>
+          <a href="../../contact/">Contact</a>
+          <a
+            href="https://drive.google.com/open?id=1lSj0Nf6ep8uuYMej1a2ssYiflfjgw2LE"
+            target="_blank"
+            rel="noopener"
+            >Resume<span class="visually-hidden"> (opens in new tab)</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <article class="case">
+        <header class="wrap casehead">
+          <div>
+            <h1>TraceSkin</h1>
+            <p class="sub">End-to-end application</p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>UX/UI Designer</dd>
+            </div>
+            <div>
+              <dt>Platform</dt>
+              <dd>Mobile app concept</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>102-hour project budget</dd>
+            </div>
+          </dl>
+        </header>
+        <div class="wrap cover">
+          <img
+            src="../../images/traceskin/cover.webp"
+            width="1280"
+            height="910"
+            alt="Three TraceSkin phone screens on pink: a welcome screen, a home screen greeting Sage with morning and evening routines, and an illustrated cleanser step"
+            class="solid"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="wrap lead">
+          <p>
+            TraceSkin is a mobile app concept I designed for people who struggle to remember
+            skincare routine order, track product freshness, and recall when their skin changed. For
+            this end-to-end student project, I conducted user research, synthesized findings into
+            personas and feature priorities, and developed user flows, wireframes, visual branding,
+            and an interactive prototype. Research highlighted a need for useful records without the
+            burden of daily logging, shaping product date tracking, illustrated routine guidance,
+            and flexible skin-status updates. Usability testing revealed that the timeline needed
+            clearer meaning and expiration information needed greater visibility. I refined the
+            history cards, renamed “Timeline” to “Skincare History,” and repositioned and restyled
+            the existing expiration tag while retaining flexible logging guidance. The result was a
+            revised high-fidelity prototype designed to support routine guidance and record keeping
+            without requiring daily check-ins.
+          </p>
+        </div>
+        <div class="divider">
+          <img src="../../images/brand/star.svg" width="44" height="44" alt="" />
+        </div>
+        <div class="wrap casebody">
+          <nav class="toc" aria-label="On this page">
+            <ul>
+              <li>
+                <a href="#overview"
+                  ><img
+                    src="../../images/brand/star.svg"
+                    width="16"
+                    height="16"
+                    alt=""
+                  />Overview</a
+                >
+              </li>
+              <li>
+                <a href="#problem"
+                  ><img src="../../images/brand/star.svg" width="16" height="16" alt="" />Problem</a
+                >
+              </li>
+              <li>
+                <a href="#research"
+                  ><img
+                    src="../../images/brand/star.svg"
+                    width="16"
+                    height="16"
+                    alt=""
+                  />Research</a
+                >
+              </li>
+              <li>
+                <a href="#priorities"
+                  ><img
+                    src="../../images/brand/star.svg"
+                    width="16"
+                    height="16"
+                    alt=""
+                  />Priorities</a
+                >
+              </li>
+              <li>
+                <a href="#flows"
+                  ><img src="../../images/brand/star.svg" width="16" height="16" alt="" />Flows</a
+                >
+              </li>
+              <li>
+                <a href="#identity"
+                  ><img
+                    src="../../images/brand/star.svg"
+                    width="16"
+                    height="16"
+                    alt=""
+                  />Identity</a
+                >
+              </li>
+              <li>
+                <a href="#testing"
+                  ><img src="../../images/brand/star.svg" width="16" height="16" alt="" />Testing</a
+                >
+              </li>
+              <li>
+                <a href="#iteration"
+                  ><img
+                    src="../../images/brand/star.svg"
+                    width="16"
+                    height="16"
+                    alt=""
+                  />Iteration</a
+                >
+              </li>
+              <li>
+                <a href="#outcome"
+                  ><img src="../../images/brand/star.svg" width="16" height="16" alt="" />Outcome</a
+                >
+              </li>
+              <li>
+                <a href="#using-ai"
+                  ><img src="../../images/brand/star.svg" width="16" height="16" alt="" />Using
+                  AI</a
+                >
+              </li>
+              <li>
+                <a href="#reflection"
+                  ><img
+                    src="../../images/brand/star.svg"
+                    width="16"
+                    height="16"
+                    alt=""
+                  />Reflection</a
+                >
+              </li>
+              <li>
+                <a href="#next-steps"
+                  ><img src="../../images/brand/star.svg" width="16" height="16" alt="" />Next
+                  steps</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="content">
+            <section class="part" aria-labelledby="overview">
+              <h2 id="overview">Overview</h2>
+              <dl class="overview">
+                <div>
+                  <dt>Project type</dt>
+                  <dd>Designlab UX Academy student capstone: end-to-end mobile app design.</dd>
+                </div>
+                <div>
+                  <dt>Role</dt>
+                  <dd>
+                    UX/UI Designer, responsible for user research, synthesis, feature
+                    prioritization, user flows, wireframes, branding, high-fidelity design,
+                    prototyping, usability testing, and iterations.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Platform</dt>
+                  <dd>Mobile app concept</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Figma</dd>
+                </div>
+                <div>
+                  <dt>Timeline</dt>
+                  <dd>102-hour project budget</dd>
+                </div>
+                <div>
+                  <dt>Target users</dt>
+                  <dd>
+                    People who need help remembering skincare routine order, tracking product start
+                    and expiration dates, and keeping a record of skin changes without mandatory
+                    daily logging.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Project scope</dt>
+                  <dd>
+                    Three connected experiences: AM/PM routine guidance, product tracking, and
+                    skincare history.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Deliverables</dt>
+                  <dd>
+                    Research synthesis, personas, problem statements, feature priorities, sitemap,
+                    user flows, wireframes, visual identity, UI kit, high-fidelity mockups,
+                    interactive prototype, usability testing documentation, and design iterations.
+                  </dd>
+                </div>
+                <div>
+                  <dt>How success was evaluated</dt>
+                  <dd>
+                    Task-based usability testing assessed whether users could navigate routines,
+                    track products, and interpret skincare history. Task completion and participant
+                    feedback informed refinements to history presentation and expiration visibility.
+                    Existing flexible logging guidance was retained for further evaluation.
+                  </dd>
+                </div>
+              </dl>
+            </section>
+            <section class="part" aria-labelledby="problem">
+              <h2 id="problem">Skincare details are difficult to reconstruct from memory</h2>
+              <p>
+                Remembering a skincare routine involves more than knowing which products to use.
+                People also need to remember the order of application, when they started a product,
+                and whether their skin changed before or after introducing it. Without a reliable
+                record, those details can become difficult to reconstruct.
+              </p>
+              <p>
+                Routine guidance creates another challenge. Someone who relies on another person for
+                help may not have an independent reference when they need it. Product freshness adds
+                another layer of information to track, especially when several products are in use.
+              </p>
+              <p>
+                However, recording every routine step each day can become a burden of its own. I
+                framed the design challenge around making information available when needed without
+                turning skincare into another daily reporting task.
+              </p>
+              <p>
+                <strong
+                  >How might I help people follow their routines and maintain useful product and
+                  skin records without requiring constant logging?</strong
+                >
+              </p>
+            </section>
+            <section class="part" aria-labelledby="research">
+              <h2 id="research">People needed guidance and low-effort tracking</h2>
+              <p>
+                I used discovery research and affinity mapping to organize observations about how
+                people managed their skincare. The themes included difficulty evaluating products,
+                reconstructing skin reactions, remembering routine order, avoiding waste, and
+                relying on another person for guidance.
+              </p>
+              <p>
+                These themes pointed to two complementary needs: help with what to do now and a
+                record of what happened previously.
+              </p>
+              <p>
+                The Dana persona represented the need for a reliable product start-date record
+                rather than reconstructing events from memory. The Sandy persona represented the
+                need for an independent visual reference for routine order and product freshness.
+              </p>
+              <p>
+                Together, these needs shaped a central design goal:
+                <strong
+                  >make skincare records useful without requiring users to log every routine step
+                  daily.</strong
+                >
+                The app needed to support occasional reference and updates, not assume everyone
+                wanted a daily tracking habit.
+              </p>
+              <figure>
+                <a
+                  class="shot"
+                  href="https://www.figma.com/board/y6UqqvKkNjP8F7kltrxoIo/P2-M3-U4.1---C2-Affinity-Map?node-id=19-491&t=8mQVViArx2PuY5wA-1"
+                  target="_blank"
+                  rel="noopener"
+                  ><span class="visually-hidden">Open in Figma: </span
+                  ><img
+                    src="../../images/traceskin/affinity-map.webp"
+                    width="1280"
+                    height="711"
+                    alt="Affinity map with groups of sticky notes on a dark board, color-coded by participant"
+                    loading="lazy"
+                  /><span class="visually-hidden"> (opens in new tab)</span></a
+                >
+                <figcaption>
+                  <a
+                    target="_blank"
+                    rel="noopener"
+                    href="https://www.figma.com/board/y6UqqvKkNjP8F7kltrxoIo/P2-M3-U4.1---C2-Affinity-Map?node-id=19-491&amp;t=8mQVViArx2PuY5wA-1"
+                    >Affinity map<span class="visually-hidden"> (opens in new tab)</span></a
+                  >
+                  grouping participant observations into recurring themes.
+                </figcaption>
+              </figure>
+              <div class="row cols-2 media">
+                <div>
+                  <figure>
+                    <button type="button" class="shot">
+                      <span class="visually-hidden">Enlarge image: </span>
+                      <img
+                        src="../../images/traceskin/persona-dana.webp"
+                        width="1280"
+                        height="720"
+                        alt="Persona card for Dana, who tracks 9 to 10 active products from memory. Pains include not knowing when she started a product and abandoning an app that needed daily logging. Needs include start-date history and support for non-daily use"
+                        class="solid"
+                        loading="lazy"
+                      />
+                    </button>
+                  </figure>
+                </div>
+                <div>
+                  <figure>
+                    <button type="button" class="shot">
+                      <span class="visually-hidden">Enlarge image: </span>
+                      <img
+                        src="../../images/traceskin/persona-sandy.webp"
+                        width="1280"
+                        height="720"
+                        alt="Persona card for Sandy, whose daughter buys her products and teaches her the order. Pains include losing track of the order and saving products until they expire. Needs include a visual order reference, independence, and expiry awareness"
+                        class="solid"
+                        loading="lazy"
+                      />
+                    </button>
+                  </figure>
+                </div>
+              </div>
+              <p class="note under">
+                Research-based personas highlighting Dana’s and Sandy’s needs.
+              </p>
+            </section>
+            <section class="part" aria-labelledby="priorities">
+              <h2 id="priorities">
+                Prioritizing routine guidance, product dates, and skin history
+              </h2>
+              <p>
+                I translated the research into personas, problem statements, and feature priorities.
+                Three connected experiences became the focus of the prototype:
+              </p>
+              <ul>
+                <li>
+                  <strong>Routine guidance:</strong> Illustrated AM/PM instructions that provide a
+                  reference for skincare order.
+                </li>
+                <li>
+                  <strong>Product tracking:</strong> Start and expiration dates that help users keep
+                  a record of their products.
+                </li>
+                <li>
+                  <strong>Skincare history:</strong> Skin-status entries that users can review
+                  alongside product information.
+                </li>
+              </ul>
+              <p>
+                This scope connected immediate guidance with longer-term record keeping. Users could
+                follow a routine when they needed help and return to their history when they wanted
+                to review previous observations.
+              </p>
+              <p>
+                These core experiences were already planned in my low-fidelity wireframes. As the
+                design developed, I refined their presentation and interactions. Onboarding was the
+                only new addition introduced later in the process.
+              </p>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/feature-set.webp"
+                    width="1280"
+                    height="453"
+                    alt="Table of five must-have features, with descriptions and supporting research: one-tap product add, product and routine timeline, visual routine order reference, product freshness indicator, and minimal-routine confidence check"
+                    class="solid"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Original feature-priority plan linking proposed
+                  <a
+                    target="_blank"
+                    rel="noopener"
+                    href="https://docs.google.com/spreadsheets/d/1quPwhYuwUzoW6XvkASIQcKOQ2MW6XCPUPjlBISGss14/edit?usp=drive_link"
+                    >features<span class="visually-hidden"> spreadsheet</span
+                    ><span class="visually-hidden"> (opens in new tab)</span></a
+                  >
+                  to research findings. The final interface evolved through wireframing and testing.
+                </figcaption>
+              </figure>
+            </section>
+            <section class="part" aria-labelledby="flows">
+              <h2 id="flows">Connecting core tasks through flows, wireframes, and a prototype</h2>
+              <p>
+                I mapped user flows for accessing routines, adding products, and reviewing skincare
+                history. These flows helped establish how users would move between routine guidance
+                and their personal records.
+              </p>
+              <p>
+                I then developed wireframes to explore how the homepage could connect those tasks.
+                The homepage brought morning and evening routines, skincare history, and the
+                add-product action into one starting point.
+              </p>
+              <p>
+                As the design moved into high fidelity, I refined the visual presentation of routine
+                instructions, product-date fields, and skin-status logging. I connected the screens
+                into an interactive prototype so testing could examine both navigation and the
+                meaning of the information presented.
+              </p>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/user-flow.webp"
+                    width="1280"
+                    height="1141"
+                    alt="Flowchart for returning users. From the homepage they add a product, the routine is saved, and the AM/PM list appears. They then either edit or add a product, or follow the routine by swiping through product cards until it is complete"
+                    class="solid"
+                    loading="lazy"
+                  />
+                </button>
+              </figure>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/wireframes.webp"
+                    width="1280"
+                    height="621"
+                    alt="Four gray wireframes: a home screen, a form with Save and Cancel, a checklist of routine steps, and a single step with a large image and page dots"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Selected low-fidelity wireframes showing the initial structure for accessing and
+                  following a routine.
+                </figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/returning-user-screens.webp"
+                    width="1280"
+                    height="406"
+                    alt="Six TraceSkin screens in order: home, add a product, product type menu, morning routine list, edit routine list, and step 1, cleanser"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  The returning-user
+                  <a
+                    target="_blank"
+                    rel="noopener"
+                    href="https://www.figma.com/board/nEE6PTG7wHCYwdOCXozDAY/P2-M3-U6.2---C2-User-Flows---Iteration?node-id=0-1&amp;t=PWyCmsmsDE6dbi4a-1"
+                    >flow<span class="visually-hidden"> diagram in Figma</span
+                    ><span class="visually-hidden"> (opens in new tab)</span></a
+                  >
+                  and corresponding high-fidelity screens show how users access, add to, edit, and
+                  follow their skincare routine.
+                </figcaption>
+              </figure>
+            </section>
+            <section class="part" aria-labelledby="identity">
+              <h2 id="identity">Building a calm visual identity without a clinical feel</h2>
+              <p>
+                I used the moodboard to establish five brand values: quiet, honest, steady,
+                unpretentious, and effortless. Soft neutrals, green, and warm terracotta tones
+                supported a calm, approachable direction rather than a clinical appearance.
+              </p>
+              <p>
+                The visual identity combined Cormorant Garamond headings with Raleway body text.
+                Product illustrations supported the routine guidance, while repeated colors and
+                interface elements connected the different screens.
+              </p>
+              <p>
+                For the logo, I explored 12 sketches before narrowing the direction to two concepts
+                and choosing the flowing “T” mark. Its circle and dot connected the identity to
+                routine, tracking, and the beginning of a record. Peer feedback described the
+                selected direction as minimal, calming, and recognizable.
+              </p>
+              <p>
+                My mentor identified a practical issue: the strokes were too thin and could break
+                apart at smaller sizes. In the final prototype, I made the strokes five times
+                thicker than in earlier versions. This preserved the concept while addressing the
+                feedback about small-size legibility.
+              </p>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/logo-exploration.webp"
+                    width="1280"
+                    height="634"
+                    alt="Logo board with 12 sketches, two concept options, the chosen flowing T inside a circle, size variations, app icons in five colors, and a final version with thicker strokes"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>Logo sketches and iterations</figcaption>
+              </figure>
+            </section>
+            <section class="part" aria-labelledby="testing">
+              <h2 id="testing">Completing tasks did not always mean understanding the history</h2>
+              <p>
+                I evaluated the prototype through tasks involving routines, product tracking, and
+                skincare history. The results showed strong task completion, but also revealed a gap
+                between reaching information and understanding it.
+              </p>
+              <p>
+                <strong>Dana: Completed 5 of 5 tasks</strong><br />Dana found the visual routine
+                instructions helpful but had minor confusion interpreting the timeline.
+              </p>
+              <p>
+                <strong>Sandy: Completed 5 of 5 tasks</strong><br />Sandy found expiration tracking
+                useful but wanted expiration status to be easier to identify.
+              </p>
+              <p>
+                <strong>Marcus: Completed 4 of 5 tasks independently</strong><br />Marcus found the
+                routine easy to follow but struggled to understand the timeline’s purpose.
+              </p>
+              <h3>What the findings changed</h3>
+              <p>
+                <strong>Timeline clarity became the highest priority.</strong> Users needed more
+                than access to their history. They needed to understand what each entry represented.
+              </p>
+              <p>
+                Expiration visibility and guidance about when to log skin status were additional
+                priorities. I refined the history cards and expiration tag while retaining the
+                existing flexible logging instructions. Whether those instructions were sufficient
+                remained a question for follow-up testing.
+              </p>
+              <p>
+                At the same time, testing supported the illustrated routine instructions. I retained
+                that approach and focused revisions on the areas where users experienced difficulty.
+              </p>
+              <figure class="tall">
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/timeline-before.webp"
+                    width="487"
+                    height="995"
+                    alt='TraceSkin Timeline screen before changes. Four dated entries appear on green cards with pink status text, a small pink "Expires in 5 days" tag sits under Moisturizer, and the Log skin status button is red'
+                    loading="lazy"
+                  />
+                </button>
+              </figure>
+              <p class="note">
+                Prototype used in usability testing. Participants reported difficulty interpreting
+                the timeline and wanted expiration status to be easier to identify.
+              </p>
+            </section>
+            <section class="part" aria-labelledby="iteration">
+              <h2 id="iteration">Refining skincare history after usability testing</h2>
+              <p>
+                Testing highlighted difficulty interpreting the timeline and noticing expiration
+                information. I focused the next iteration on clearer labeling and visual
+                presentation while retaining the existing tracking and logging features.
+              </p>
+              <ul>
+                <li>
+                  <strong>Renaming the feature</strong><br />I changed “Timeline” to “Skincare
+                  History” to make the section’s purpose more explicit.
+                </li>
+                <li>
+                  <strong>Refining the history cards</strong><br />I replaced the green card
+                  backgrounds with light surfaces and changed the status descriptions from pink to
+                  dark text. Product names and icons received a more consistent visual treatment,
+                  while the existing dates and color-coded status markers remained.
+                </li>
+                <li>
+                  <strong>Making expiration information more prominent</strong><br />The expiration
+                  tag was already present in the tested prototype. I repositioned it beside the
+                  product information and changed it from a pink tag to a terracotta tag to give it
+                  greater visual emphasis.
+                </li>
+                <li>
+                  <strong>Keeping flexible logging guidance</strong><br />I retained the “Log skin
+                  status” action and the instruction, “Log anytime you notice a change. No set
+                  schedule.” I updated the button and navigation styling to match the final visual
+                  direction rather than introducing a new logging requirement.
+                </li>
+              </ul>
+              <p>
+                These changes were intended to address the testing findings, but I did not conduct a
+                follow-up usability test. I therefore cannot claim that they resolved the original
+                confusion.
+              </p>
+              <div class="row cols-2 media">
+                <div>
+                  <figure class="tall">
+                    <button type="button" class="shot">
+                      <span class="visually-hidden">Enlarge image: </span>
+                      <img
+                        src="../../images/traceskin/timeline-before.webp"
+                        width="487"
+                        height="995"
+                        alt='TraceSkin Timeline screen before changes. Four dated entries appear on green cards with pink status text, a small pink "Expires in 5 days" tag sits under Moisturizer, and the Log skin status button is red'
+                        loading="lazy"
+                      />
+                    </button>
+                    <figcaption>Before: Timeline screen used in usability testing.</figcaption>
+                  </figure>
+                </div>
+                <div>
+                  <figure class="tall">
+                    <button type="button" class="shot">
+                      <span class="visually-hidden">Enlarge image: </span>
+                      <img
+                        src="../../images/traceskin/skincare-history-after.webp"
+                        width="483"
+                        height="997"
+                        alt='TraceSkin Skincare History screen after changes. Entries are on white cards with dark status text, a terracotta "Expires in 5 days" tag sits beside Moisturizer, and the Log skin status button is green'
+                        loading="lazy"
+                      />
+                    </button>
+                    <figcaption>
+                      After: Renamed Skincare History, with lighter cards, darker status text, a
+                      repositioned expiration tag, and updated button and navigation styling.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </section>
+            <section class="part" aria-labelledby="outcome">
+              <h2 id="outcome">Bringing routine guidance and personal records together</h2>
+              <p>
+                The final high-fidelity prototype brought the three core experiences into a
+                connected mobile app concept. I also added onboarding later in the design process to
+                introduce the app’s purpose and help first-time users get started.
+              </p>
+              <p>
+                Illustrated AM/PM routines provided a reference for skincare order. Product tracking
+                captured start and expiration dates. Skincare history combined dated entries with
+                skin-status information that users could revisit.
+              </p>
+              <p>
+                The final design refined the history cards and expiration tag while retaining
+                flexible logging guidance. These changes were intended to make existing information
+                easier to interpret without adding daily tracking requirements.
+              </p>
+              <p>
+                The outcome was a revised interactive prototype and UI kit, not a launched app. The
+                next evaluation would need to establish whether the changes improved comprehension
+                and whether the records remained useful over time.
+              </p>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/all-screens.webp"
+                    width="1280"
+                    height="280"
+                    alt="Two rows of small TraceSkin screens covering sign-up, home, adding products, routines, and skincare history"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>Overview of TraceSkin’s final high-fidelity screens.</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/account-screens.webp"
+                    width="1280"
+                    height="544"
+                    alt='Five TraceSkin screens: welcome with sign-in options, create an account, log in, an empty home reading "Your routine is empty," and a home with routines and history'
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Account creation, login, and homepage states for new and returning users.
+                </figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/routine-screens.webp"
+                    width="1280"
+                    height="545"
+                    alt="Five TraceSkin screens: add product details, product type menu, morning routine list, edit routine list, and an illustrated step 1, cleanser"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Adding products, editing AM/PM routines, and following illustrated skincare
+                  instructions.
+                </figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot">
+                  <span class="visually-hidden">Enlarge image: </span>
+                  <img
+                    src="../../images/traceskin/history-screens.webp"
+                    width="1280"
+                    height="458"
+                    alt="Six TraceSkin screens: empty skincare history, a blank log form, product menu, cleanser selected, product menu open again, and a filled history timeline"
+                    loading="lazy"
+                  />
+                </button>
+                <figcaption>
+                  Reviewing skincare history and logging skin status for a selected product.
+                </figcaption>
+              </figure>
+              <aside class="proto">
+                <img
+                  src="../../images/traceskin/prototype-home.webp"
+                  width="483"
+                  height="997"
+                  alt='TraceSkin home screen reading "Hello, Sage!" with a week calendar, morning routine, evening routine, skincare history, and an Add products button'
+                  loading="lazy"
+                />
+                <div>
+                  <p>
+                    Explore the interactive prototype to follow the skincare journey from adding
+                    products to managing routines and logging changes in skin status.
+                  </p>
+                  <a
+                    class="btn primary"
+                    href="https://www.figma.com/proto/XwZ8VSJ56C0PphuuOYTCwH/P2-M3-U10.1---Final-HF-Prototype-V4?node-id=4245-16581&amp;viewport=44%2C569%2C0.07&amp;t=OGUi6ZSvcvLgmujs-1&amp;scaling=contain&amp;content-scaling=fixed&amp;starting-point-node-id=4245%3A16581&amp;page-id=4183%3A3081"
+                    target="_blank"
+                    rel="noopener"
+                    >Open the prototype<span class="visually-hidden"> (opens in new tab)</span></a
+                  >
+                </div>
+              </aside>
+            </section>
+            <section class="part" aria-labelledby="using-ai">
+              <h2 id="using-ai">Using AI to support competitive research and case-study writing</h2>
+              <p>
+                I used AI to support my competitive analysis by researching skincare apps and
+                exploring how they approached routine guidance, product tracking, and skin-history
+                logging. This helped me organize comparison points and identify areas for further
+                investigation.
+              </p>
+              <p>
+                AI-generated information served as a starting point rather than definitive evidence,
+                since competitor features can change or be described inaccurately. I remained
+                responsible for interpreting the research and deciding how it related to TraceSkin’s
+                goals.
+              </p>
+              <p>
+                I also used AI to help organize completed project materials into the case-study
+                summary, outline, and draft. I reviewed and corrected the writing when it presented
+                existing features as post-testing additions. This reinforced the importance of
+                checking AI-assisted descriptions against my actual screens and project history,
+                especially when distinguishing design refinements from validated outcomes.
+              </p>
+            </section>
+            <div class="divider">
+              <img src="../../images/brand/star.svg" width="44" height="44" alt="" />
+            </div>
+            <section class="part" aria-labelledby="reflection">
+              <h2 id="reflection">Reflection</h2>
+              <h3>What insights did I learn from this project?</h3>
+              <p>
+                <strong>Task completion does not tell the whole story.</strong><br />The results
+                showed that someone could complete a task while still struggling to interpret the
+                timeline. This reinforced the importance of evaluating what users understand, not
+                just where they navigate.
+              </p>
+              <p>
+                <strong>Low-effort tracking requires clear expectations.</strong><br />Providing a
+                logging feature does not automatically communicate how often it should be used. The
+                “No set schedule” guidance made the intended flexibility explicit and connected the
+                interface back to the research goal.
+              </p>
+              <p>
+                <strong>Keeping what works is also a design decision.</strong><br />Testing
+                supported the illustrated routine instructions. Retaining them allowed me to focus
+                revisions on history interpretation and expiration visibility instead of changing
+                every part of the design.
+              </p>
+              <p>
+                <strong>Brand details need to work at actual interface sizes.</strong><br />The logo
+                feedback showed why a mark needs to be evaluated in context, not only as a large
+                standalone graphic. Increasing its stroke thickness addressed a practical concern
+                while preserving the visual direction.
+              </p>
+              <h3>What would I do differently?</h3>
+              <p>
+                <strong>Make comprehension a distinct success criterion.</strong><br />I would
+                assess whether users can explain a history entry in their own words alongside
+                whether they complete the task. This would make interpretation a more explicit part
+                of the evaluation.
+              </p>
+              <p>
+                <strong>Plan a follow-up validation round.</strong><br />I would reserve time to
+                test whether the revised history cards improve interpretation and whether the
+                existing logging guidance clearly communicates when to record a change.
+              </p>
+              <p>
+                <strong>Check small-scale branding earlier.</strong><br />I would review logo
+                concepts at their intended mobile sizes earlier in the process, before refining the
+                final direction.
+              </p>
+            </section>
+            <section class="part" aria-labelledby="next-steps">
+              <h2 id="next-steps">Future Opportunities</h2>
+              <h3>Test whether the refinements make skincare history clearer</h3>
+              <p>
+                A follow-up usability test would help me understand whether the changes to skincare
+                history addressed the confusion observed in the earlier round. I would focus on
+                three questions:
+              </p>
+              <ul>
+                <li>
+                  <strong>Can users interpret the skincare history independently?</strong> Ask users
+                  to explain what the dates, status icons, and descriptive text mean within a
+                  history entry, without assistance.
+                </li>
+                <li>
+                  <strong>Is expiration information noticeable and understandable?</strong> Check
+                  whether users find the expiration tag and understand which product it refers to.
+                </li>
+                <li>
+                  <strong>Does the logging guidance communicate flexibility?</strong> Ask users when
+                  they would expect to record a skin change and whether they believe daily check-ins
+                  are required.
+                </li>
+              </ul>
+              <p>
+                I would also evaluate the onboarding added later in the design process to understand
+                whether it helps first-time users recognize the app’s purpose and know how to get
+                started.
+              </p>
+              <p>
+                These next steps would evaluate the clarity of the final prototype rather than
+                assume that the design changes resolved the original issues.
+              </p>
+            </section>
+          </div>
+        </div>
+      </article>
+      <div class="divider">
+        <img src="../../images/brand/star.svg" width="44" height="44" alt="" />
+      </div>
+      <nav class="wrap pager" aria-label="More projects">
+        <a href="../leep-audio-client/"><span>Previous project</span>Leep Audio</a>
+        <a class="next" href="../weverse/"><span>Next project</span>Weverse Shop</a>
+      </nav>
+      <section class="cta wrap">
+        <h2>Have any questions about this project?</h2>
+        <a class="btn primary" href="../../contact/">Contact me</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <a class="wordmark" href="../../" aria-label="Karen Yu, home"
+            ><img src="../../images/brand/wordmark.svg" width="240" height="24" alt=""
+          /></a>
+          <p>Product designer based in Los Angeles, CA</p>
+        </div>
+        <nav aria-label="Footer">
+          <a href="../../work/">Work</a>
+          <a href="../../about-me/">About</a>
+          <a href="../../contact/">Contact</a>
+        </nav>
+        <div class="follow">
+          <p>Follow me</p>
+          <nav aria-label="Social and email">
+            <a
+              href="https://www.linkedin.com/in/karenyuart/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn (opens in new tab)"
+              title="LinkedIn"
+              ><img src="../../images/brand/icon-linkedin.svg" width="24" height="24" alt=""
+            /></a>
+            <a
+              href="https://www.instagram.com/karart.land/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram (opens in new tab)"
+              title="Instagram"
+              ><img src="../../images/brand/icon-instagram.svg" width="24" height="24" alt=""
+            /></a>
+            <a href="mailto:contact@karen-yu.com" aria-label="Email" title="Email"
+              ><img src="../../images/brand/icon-email.svg" width="24" height="24" alt=""
+            /></a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+    <dialog id="zoom" aria-label="Enlarged image">
+      <button type="button" class="btn" id="zoom-close">
+        Close<span class="visually-hidden"> enlarged image</span>
+      </button>
+      <div><img alt="" /></div>
+    </dialog>
+  </body>
+</html>

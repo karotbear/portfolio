@@ -1,0 +1,37 @@
+/* Image sequences with Previous / Next. */
+
+.track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  border-radius: 6px;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.track img {
+  flex: 0 0 100%;
+  width: 100%;
+  object-fit: contain;
+  scroll-snap-align: center;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.steps .btn {
+  padding: 8px 16px;
+  font-size: 0.875rem;
+}

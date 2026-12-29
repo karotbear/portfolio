@@ -1,0 +1,89 @@
+/* Home page. */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+  padding: clamp(48px, 8vw, 104px) 0 24px;
+}
+
+.hero p {
+  font-size: 1.125rem;
+  color: var(--muted);
+  max-width: 46ch;
+  margin: 28px 0 0;
+}
+
+.hero > img {
+  width: 100%;
+}
+
+.features {
+  margin-top: 48px;
+  display: grid;
+  gap: 72px;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+}
+
+.feature h3 {
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  margin-bottom: 14px;
+}
+
+.feature h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.feature h3 a:hover {
+  text-decoration: underline;
+}
+
+.feature p {
+  color: var(--muted);
+}
+
+.feature .facts {
+  margin-top: 24px;
+}
+
+.about-strip {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: clamp(24px, 5vw, 72px);
+  margin-top: 112px;
+}
+
+.about-strip p {
+  max-width: 62ch;
+}
+
+@media (max-width: 860px) {
+  .hero,
+  .feature,
+  .about-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero > img {
+    max-width: 380px;
+    margin-inline: auto;
+  }
+
+  .about-strip {
+    margin-top: 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .features {
+    gap: 56px;
+  }
+}

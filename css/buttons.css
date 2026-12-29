@@ -1,0 +1,40 @@
+/* Pill buttons. */
+
+.btn {
+  display: inline-block;
+  font: 500 0.95rem/1.2 var(--sans);
+  padding: 14px 26px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+
+.btn:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.btn.primary {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--bg);
+}
+
+.btn.primary:hover {
+  background: var(--green-hover);
+  border-color: var(--green-hover);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
