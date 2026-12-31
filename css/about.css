@@ -16,14 +16,76 @@
   max-width: 56ch;
 }
 
-.plate {
-  background: linear-gradient(135deg, #87ab49 20%, #a7b9ec 85%);
+.portrait {
+  background:
+    url("../images/about/portrait-stars.svg") top / 100% auto no-repeat,
+    linear-gradient(135deg, var(--blue), var(--green));
   border-radius: 6px;
-  padding: 9% 10%;
+  padding: 10% 7% 0;
+  overflow: hidden;
+}
+
+.portrait img {
+  width: 100%;
+}
+
+.art {
+  margin-top: 112px;
+}
+
+.art h2 {
+  margin-bottom: 12px;
+}
+
+.art > p {
+  color: var(--muted);
+}
+
+/* The tall poster sits beside two stacked images of about the same total height. */
+.art-grid {
+  display: grid;
+  grid-template-columns: 43fr 57fr;
+  gap: 32px 24px;
+  align-items: start;
+  margin-top: 40px;
+}
+
+.art figure {
+  margin: 0;
+}
+
+.art figure:first-child {
+  grid-row: span 2;
+}
+
+.art img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.art figcaption {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  margin-top: 12px;
 }
 
 @media (max-width: 860px) {
   .about {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portrait {
+    max-width: 480px;
+  }
+
+  .art {
+    margin-top: 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .art-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }

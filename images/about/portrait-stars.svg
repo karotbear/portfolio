@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 551" fill="#f8f7f4">
+  <defs>
+    <path id="star" d="M0-69C2-42 6-18 12-11.500C18-5 38-2 63 0C38 2 18 5 12 11.500C6 18 2 42 0 69C-2 42-6 18-12 11.500C-18 5-38 2-63 0C-38-2-18-5-12-11.500C-6-18-2-42 0-69Z" />
+  </defs>
+  <use href="#star" transform="translate(82 112) scale(0.62)" />
+  <use href="#star" transform="translate(120 206) scale(0.3)" />
+  <use href="#star" transform="translate(478 128) scale(0.86)" />
+  <use href="#star" transform="translate(424 52) scale(0.32)" />
+  <use href="#star" transform="translate(512 258) scale(0.36)" />
+  <use href="#star" transform="translate(66 266) scale(0.2)" />
+  <use href="#star" transform="translate(176 50) scale(0.27)" />
+</svg>
