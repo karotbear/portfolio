@@ -20,13 +20,13 @@ images/brand/           Logo, star and icons (SVG)
 
 ### CSS
 
-| File                                                              | What it styles                                             |
-| ----------------------------------------------------------------- | ---------------------------------------------------------- |
-| `base.css`                                                        | Colors, fonts and defaults. Start here to change the look. |
-| `header.css`, `footer.css`, `buttons.css`, `divider.css`          | Parts on every page                                        |
-| `call-to-action.css`, `facts.css`, `projects.css`                 | Parts shared by some pages                                 |
-| `home.css`, `work.css`, `about.css`, `contact.css`                | Single pages                                               |
-| `case-study.css`, `figures.css`, `carousel.css`, `image-zoom.css` | Case studies                                               |
+| File                                                                             | What it styles                                             |
+| -------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| `base.css`                                                                       | Colors, fonts and defaults. Start here to change the look. |
+| `header.css`, `footer.css`, `buttons.css`, `divider.css`                         | Parts on every page                                        |
+| `call-to-action.css`, `facts.css`, `projects.css`                                | Parts shared by some pages                                 |
+| `home.css`, `work.css`, `about.css`, `contact.css`                               | Single pages                                               |
+| `case-study.css`, `summary.css`, `figures.css`, `carousel.css`, `image-zoom.css` | Case studies                                               |
 
 ### JavaScript
 

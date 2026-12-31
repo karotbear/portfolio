@@ -20,16 +20,6 @@
   border: 1px solid var(--line);
 }
 
-.lead {
-  margin-top: 56px;
-}
-
-.lead p {
-  font-size: 1.125rem;
-  max-width: 68ch;
-  margin-inline: auto;
-}
-
 .casebody {
   display: grid;
   grid-template-columns: 168px minmax(0, 1fr);

@@ -1,0 +1,28 @@
+/* Problem / What I did / What I learned, at the top of a case study. */
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px clamp(28px, 4vw, 56px);
+  margin-top: 56px;
+}
+
+.summary dt {
+  font: 500 1.3rem/1.35 var(--serif);
+  margin-bottom: 12px;
+}
+
+.summary dd {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+@media (max-width: 860px) {
+  .summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summary dd {
+    max-width: 68ch;
+  }
+}

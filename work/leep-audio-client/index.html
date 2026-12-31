@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="../../css/divider.css" />
     <link rel="stylesheet" href="../../css/facts.css" />
     <link rel="stylesheet" href="../../css/case-study.css" />
+    <link rel="stylesheet" href="../../css/summary.css" />
     <link rel="stylesheet" href="../../css/figures.css" />
     <link rel="stylesheet" href="../../css/image-zoom.css" />
     <link rel="stylesheet" href="../../css/carousel.css" />
@@ -83,31 +84,40 @@
         <div class="wrap cover">
           <img
             src="../../images/leep-audio/cover.webp"
-            width="1272"
+            width="1280"
             height="910"
-            alt='Leep Audio logo, a neon outline of a microphone inside a circle, with the tagline "The ecosystem for emerging music"'
+            alt='Before and after of the Leep creator profile. Before: a sparse page with tabs and an empty box reading "No featured tracks yet." After: a single page for a producer named VELA with a banner, photo, bio, a gold Collaborate button, and featured tracks'
             class="solid"
             fetchpriority="high"
           />
         </div>
-        <div class="wrap lead">
-          <p>
-            <a target="_blank" rel="noopener" href="https://leepaudio.com/"
-              >Leep Audio<span class="visually-hidden"> (opens in new tab)</span></a
-            >
-            is a beta music platform where emerging artists share tracks and find collaborators. As
-            the UX/UI designer for Stream 4 of a four-person Designlab client team, I redesigned the
-            creator profile and the story card that represents creators in Discovery. The live
-            profile gave visitors no working way to act on a creator they had just found, and gave
-            new creators with no uploads nothing to show. Working from a current-state teardown, the
-            client's research, and weekly stand-ups, I replaced empty tabs with a single scroll,
-            made Collaborate the primary action, and paired every empty owner section with a next
-            step. I built hi-fi components on the inherited style tile in Figma and tested a
-            seven-task prototype with three participants. Testing overturned one of my own
-            decisions: hiding availability when it was off went unnoticed, so absence is not a
-            signal. Five priority changes came from all three participants.
-          </p>
-        </div>
+        <dl class="wrap summary">
+          <div>
+            <dt>The problem</dt>
+            <dd>
+              <a target="_blank" rel="noopener" href="https://leepaudio.com/"
+                >Leep Audio<span class="visually-hidden"> (opens in new tab)</span></a
+              >
+              helps emerging artists find collaborators. But its live profile gave visitors no
+              working way to reach a creator, and new creators had nothing to show.
+            </dd>
+          </div>
+          <div>
+            <dt>What I did</dt>
+            <dd>
+              I redesigned the creator profile and story card: one scrolling page instead of tabs,
+              Collaborate as the main action, and a next step in every empty section of the owner’s
+              view.
+            </dd>
+          </div>
+          <div>
+            <dt>What I learned</dt>
+            <dd>
+              Testing with three participants overturned one of my own decisions. Hiding
+              availability when it was off went unnoticed, so absence is not a signal.
+            </dd>
+          </div>
+        </dl>
         <div class="divider">
           <img src="../../images/brand/star.svg" width="44" height="44" alt="" />
         </div>
