@@ -51,6 +51,73 @@
   box-shadow: inset 0 -2px var(--green);
 }
 
+/* Projects menu under Work. Opens on hover or keyboard focus. */
+
+.menu {
+  position: relative;
+}
+
+.menu > a {
+  display: block;
+}
+
+.menu ul {
+  position: absolute;
+  top: calc(100% + 11px);
+  left: -20px;
+  min-width: 190px;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background: var(--raise);
+  border: 1px solid var(--line);
+  border-radius: 0 0 12px 12px;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.15s,
+    visibility 0.15s;
+}
+
+/* Covers the gap so the menu stays open while the pointer moves down to it. */
+.menu ul::before {
+  content: "";
+  position: absolute;
+  inset: -13px 0 auto;
+  height: 13px;
+}
+
+.site-header .menu ul a {
+  display: block;
+  padding: 10px 20px;
+  white-space: nowrap;
+}
+
+.site-header .menu ul a:hover {
+  background: var(--line);
+}
+
+.site-header .menu ul a[aria-current] {
+  box-shadow: inset 2px 0 var(--green);
+}
+
+.site-header .menu ul a:focus-visible {
+  outline-offset: -2px;
+}
+
+/* On touch screens there is no hover, so Work opens the page of all projects. */
+@media (hover: hover) {
+  .menu:not(.closed):hover ul {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+.menu:not(.closed):has(:focus-visible) ul {
+  visibility: visible;
+  opacity: 1;
+}
+
 @media (max-width: 640px) {
   .brand span {
     position: absolute;

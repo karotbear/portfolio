@@ -22,6 +22,7 @@
     <link rel="stylesheet" href="../css/divider.css" />
     <link rel="stylesheet" href="../css/contact.css" />
     <script src="../js/contact-form.js" defer></script>
+    <script src="../js/menu.js" defer></script>
     <script src="../js/local-links.js" defer></script>
   </head>
   <body>
@@ -33,7 +34,15 @@
           <span>Karen Yu</span>
         </a>
         <nav aria-label="Main">
-          <a href="../work/">Work</a>
+          <div class="menu">
+            <a href="../work/">Work</a>
+            <ul aria-label="Projects">
+              <li><a href="../work/leep-audio-client/">Leep Audio</a></li>
+              <li><a href="../work/traceskin/">TraceSkin</a></li>
+              <li><a href="../work/weverse/">Weverse Shop</a></li>
+              <li><a href="../work/chatti/">Chatti</a></li>
+            </ul>
+          </div>
           <a href="../about-me/">About</a>
           <a href="../contact/" aria-current="page">Contact</a>
           <a

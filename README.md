@@ -36,13 +36,14 @@ images/brand/           Logo, star and icons (SVG)
 | `image-zoom.js`        | Opens an image full screen                              |
 | `carousel.js`          | Previous / Next for image sequences                     |
 | `contact-form.js`      | Checks the form and sends it to Google Forms            |
+| `menu.js`              | Closes the Projects menu in the header with Escape      |
 | `local-links.js`       | Makes links work when files are opened without a server |
 
 ## Common changes
 
 - **Colors and fonts:** edit the variables at the top of `css/base.css`.
 - **Header or footer:** these are repeated in each page, so make the same edit in all eight.
-- **New case study:** copy a folder in `work/`, add images to `images/<project>/`, then add the project to `index.html` and `work/index.html`.
+- **New case study:** copy a folder in `work/`, add images to `images/<project>/`, then add the project to `index.html`, `work/index.html` and the Work menu in every page's header.
 - **Images:** always write `alt` text that describes what the image shows.
 
 ## Preview and publish

@@ -34,6 +34,7 @@
     <link rel="stylesheet" href="../../css/call-to-action.css" />
     <script src="../../js/table-of-contents.js" defer></script>
     <script src="../../js/image-zoom.js" defer></script>
+    <script src="../../js/menu.js" defer></script>
     <script src="../../js/local-links.js" defer></script>
   </head>
   <body>
@@ -45,7 +46,15 @@
           <span>Karen Yu</span>
         </a>
         <nav aria-label="Main">
-          <a href="../../work/" aria-current="page">Work</a>
+          <div class="menu">
+            <a href="../../work/" aria-current="true">Work</a>
+            <ul aria-label="Projects">
+              <li><a href="../../work/leep-audio-client/">Leep Audio</a></li>
+              <li><a href="../../work/traceskin/">TraceSkin</a></li>
+              <li><a href="../../work/weverse/">Weverse Shop</a></li>
+              <li><a href="../../work/chatti/" aria-current="page">Chatti</a></li>
+            </ul>
+          </div>
           <a href="../../about-me/">About</a>
           <a href="../../contact/">Contact</a>
           <a
