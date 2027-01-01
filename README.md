@@ -27,6 +27,7 @@ images/brand/           Logo, star and icons (SVG)
 | `call-to-action.css`, `facts.css`, `projects.css`                                | Parts shared by some pages                                 |
 | `home.css`, `work.css`, `about.css`, `contact.css`                               | Single pages                                               |
 | `case-study.css`, `summary.css`, `figures.css`, `carousel.css`, `image-zoom.css` | Case studies                                               |
+| `monitors.css`                                                                   | Desktop monitor frames on the Leep Audio page              |
 
 ### JavaScript
 

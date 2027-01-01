@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="../../css/case-study.css" />
     <link rel="stylesheet" href="../../css/summary.css" />
     <link rel="stylesheet" href="../../css/figures.css" />
+    <link rel="stylesheet" href="../../css/monitors.css" />
     <link rel="stylesheet" href="../../css/image-zoom.css" />
     <link rel="stylesheet" href="../../css/carousel.css" />
     <link rel="stylesheet" href="../../css/call-to-action.css" />
@@ -90,15 +91,41 @@
             </div>
           </dl>
         </header>
-        <div class="wrap cover">
-          <img
-            src="../../images/leep-audio/cover.webp"
-            width="1280"
-            height="910"
-            alt='Before and after of the Leep creator profile. Before: a sparse page with tabs and an empty box reading "No featured tracks yet." After: a single page for a producer named VELA with a banner, photo, bio, a gold Collaborate button, and featured tracks'
-            class="solid"
-            fetchpriority="high"
-          />
+        <div class="wrap monitors">
+          <div>
+            <p class="monitors-label"><strong>Before</strong></p>
+            <div class="monitor">
+              <div class="screen">
+                <img
+                  class="zoomed"
+                  src="../../images/leep-audio/live-public-tracks.webp"
+                  width="2048"
+                  height="1007"
+                  alt='Live Leep profile for Karstelle, with Tracks, Collaborations, and About tabs above an empty box reading "No featured tracks yet"'
+                />
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="monitors-label"><strong>After</strong> <span>Scroll to explore ↓</span></p>
+            <div class="monitor">
+              <div
+                class="screen scrolls"
+                tabindex="0"
+                role="region"
+                aria-label="After: redesigned profile, scrollable"
+              >
+                <img
+                  class="page"
+                  src="../../images/leep-audio/public-profile-full.webp"
+                  width="1121"
+                  height="2048"
+                  alt="Full redesigned public profile for VELA. The identity block and gold Collaborate button come first, then three featured tracks, two featured collaborations, milestones, and setup"
+                  fetchpriority="high"
+                />
+              </div>
+            </div>
+          </div>
         </div>
         <dl class="wrap summary">
           <div>
@@ -1094,6 +1121,33 @@
                 </button>
                 <figcaption>All eight story card variants for the Discovery Page</figcaption>
               </figure>
+              <aside class="proto desktop">
+                <div class="monitor">
+                  <div class="screen">
+                    <img
+                      class="page"
+                      src="../../images/leep-audio/public-profile-full.webp"
+                      width="1121"
+                      height="2048"
+                      alt="Top of the redesigned profile for VELA on a desktop monitor, with a banner, photo, and Producer label"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <p>
+                    Explore the interactive prototype to see the redesigned profile and try its main
+                    actions, such as requesting to collaborate and sharing a track.
+                  </p>
+                  <a
+                    class="btn primary"
+                    href="https://www.figma.com/proto/RrcusoNMi1gohDcuopgjqZ/Brief-4-Leep-Story-Card-and-Profile?node-id=380-24944&amp;t=o0MZthybEDl61PtZ-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=299%3A15301"
+                    target="_blank"
+                    rel="noopener"
+                    >Open the prototype<span class="visually-hidden"> (opens in new tab)</span></a
+                  >
+                </div>
+              </aside>
             </section>
             <section class="part" aria-labelledby="testing">
               <h2 id="testing">
