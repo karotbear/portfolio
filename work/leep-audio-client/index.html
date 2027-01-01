@@ -69,7 +69,7 @@
           <dl class="facts">
             <div>
               <dt>Role</dt>
-              <dd>UX/UI Designer, Stream 4 of a four-person team</dd>
+              <dd>UX/UI Designer on a four-person team</dd>
             </div>
             <div>
               <dt>Platform</dt>
@@ -189,9 +189,7 @@
                   <dd>
                     UX/UI Designer and owner of Stream 4: Identity and Standing. I was responsible
                     for the creator profile (owner and public views) and the story card that
-                    represents creators in Discovery. My work covered the current-state teardown,
-                    synthesis, information architecture, user flows, wireframes, high-fidelity
-                    design, component building, usability testing, and developer handoff.
+                    represents creators in Discovery.
                   </dd>
                 </div>
                 <div>
@@ -207,17 +205,7 @@
                     </ul>
                   </dd>
                 </div>
-                <div>
-                  <dt>Stakeholders</dt>
-                  <dd>
-                    The CEO, COO, and UX Design Lead, through weekly client stand-ups and a shared
-                    help channel.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Platform</dt>
-                  <dd>Desktop web</dd>
-                </div>
+
                 <div>
                   <dt>Tools</dt>
                   <dd>Figma, Riipen, Google Workspace, Discord</dd>
@@ -260,14 +248,7 @@
                     </ul>
                   </dd>
                 </div>
-                <div>
-                  <dt>Deliverables</dt>
-                  <dd>
-                    Current-state teardown, affinity map, feature set, sitemap, user flows,
-                    annotated wireframes, design system components, high-fidelity wireframes,
-                    usability testing plan and script, research report, and developer handoff.
-                  </dd>
-                </div>
+
                 <div>
                   <dt>How success was measured</dt>
                   <dd>
@@ -532,77 +513,32 @@
                   </figure>
                 </div>
               </div>
-              <h3>What I owned, and what I handed off</h3>
+              <h3>One list, two front doors</h3>
               <p>
-                I owned Stream 4: the creator profile in both its owner and public views, the
-                Request to Collaborate flow that starts from the profile, and the story card that
-                represents a creator elsewhere on the platform. Everything else the profile touched,
-                I treated as an entry point rather than something I would design:
-              </p>
-              <ul>
-                <li>
-                  <strong>Stream 1, Discovery:</strong> The story card is my component, but it's
-                  rendered on Discovery pages Jelena owns, and her page already has its own primary
-                  action. So I designed the card as display only, with no owner controls in any
-                  state, and kept its own primary action, Follow, inside the card itself.
-                </li>
-                <li>
-                  <strong>Stream 2, Creation and Collaboration:</strong> Taya's stream covers how
-                  creators upload tracks to My Music and how they connect with each other, including
-                  the music player and the follower and following connections page. My profile lets
-                  a creator choose which of their existing tracks to feature and in what order. It
-                  never defines how a track gets uploaded.
-                </li>
-                <li>
-                  <strong>Stream 3, Competitions:</strong> Competition results feed a creator's
-                  standing. I left space for them on the profile without designing the competition
-                  flow.
-                </li>
-              </ul>
-              <p>
-                I wrote these boundaries into my
+                I owned the creator profile in both its owner and public views, the Request to
+                Collaborate flow that starts from it, and the story card that represents a creator
+                elsewhere on the platform. Everything else the profile touched, I treated as an
+                entry point. I wrote these boundaries into my
                 <a
                   target="_blank"
                   rel="noopener"
                   href="https://www.figma.com/design/RrcusoNMi1gohDcuopgjqZ/Brief-4---Leep-Story-Card---Profile?node-id=80-2942"
                   >annotations<span class="visually-hidden"> (opens in new tab)</span></a
-                >, naming the owning stream for every destination, so a developer or a future team
-                could see where my work ended and someone else's began.
+                >, so a developer or a future team could see where my work ended and someone else's
+                began.
               </p>
-              <h3>The roadblock: one list, two front doors</h3>
               <p>
                 The hardest boundary turned out to be one neither brief had named. Featured Tracks
-                can be reached from two places: from the profile, where a creator picks which tracks
-                to show, and from the upload flow in Stream 2, where a creator can feature a track
-                right after uploading it. Both write to the same list.
+                can be reached from the profile, where a creator picks which tracks to show, and
+                from Taya's upload flow in Stream 2, where a creator can feature a track right after
+                uploading it. Both write to the same list, and we only found the overlap when we
+                reviewed our work together in our last meeting.
               </p>
-              <p>
-                I was designing the profile as it existed on the live site, which already had a
-                featured tracks section, and Taya was designing her upload flow. The two briefs did
-                describe how our streams relate, with finished work flowing from Stream 2 into what
-                a profile displays. What neither brief said was who owned the featured list itself.
-                We only found the overlap when we reviewed our work together in our last meeting.
-              </p>
-              <h3>The trade-off: keep both, define the source of truth</h3>
               <p>
                 Cutting one entry point would have been the simplest fix, but both serve the creator
-                at different moments. Featuring a track while editing your profile and featuring it
-                straight after an upload are different situations. So I documented the list as one
-                shared state with two entry points:
-              </p>
-              <ul>
-                <li>My Music stays the source of truth for uploads</li>
-                <li>The profile only controls which uploads are featured and in what order</li>
-                <li>
-                  Uploading a new track hands off to the Stream 2 upload flow, not a separate
-                  profile version
-                </li>
-              </ul>
-              <p>
-                I applied the same rule to Featured Collaborations. Collaborations come from working
-                with other creators, not from the profile, so the profile's manage modal only
-                selects from collaborations the creator has already worked on. There's no upload
-                option, because uploading can't produce a collaboration.
+                at different moments. So I documented one shared list with two entry points: My
+                Music stays the source of truth for uploads, and the profile only controls which
+                uploads are featured and in what order.
               </p>
               <figure>
                 <a
@@ -623,20 +559,6 @@
                 <figcaption>
                   Low-fidelity wire frames of the featured tracks and collaboration track
                 </figcaption>
-              </figure>
-              <figure>
-                <button type="button" class="shot">
-                  <span class="visually-hidden">Enlarge image: </span>
-                  <img
-                    src="../../images/leep-audio/feature-set-v2.webp"
-                    width="1280"
-                    height="732"
-                    alt="Second feature table in four priority levels. Must-haves are now a metrics row, actionable zero states, role in the identity block, meaningful empty states, a brand banner, and owner versus visitor views"
-                    class="solid"
-                    loading="lazy"
-                  />
-                </button>
-                <figcaption>Feature Set List Version 2</figcaption>
               </figure>
             </section>
             <section class="part" aria-labelledby="design">
@@ -863,41 +785,15 @@
                 <strong
                   >every empty section in the owner view pairs its message with a next step</strong
                 >: "0 of 3 featured tracks" comes with Add a featured track, and "No setup yet"
-                comes with Add a gear. Even the banner prompts an upload, which the live profile
-                never did.
-              </p>
-              <p>
-                I built on a pattern Leep already had: an empty container with an icon and a
-                message. The live version left most of those containers without an action, or with a
-                note that the feature was coming soon. I added a gold outlined action to every one,
-                so owners get the same cue across the whole page: if something is empty, the next
-                step sits right inside it.
-              </p>
-              <p>
-                <strong>Upcoming Events</strong> <strong>and Videos</strong> show the difference
-                between the owner and public views most clearly. On the live profile, both sections
-                sat inside the About tab as empty boxes with no action. Events read "No upcoming
-                events" with the note "Events feature coming soon," and Videos read "No videos yet"
-                with "Video uploads coming soon." Visitors saw the same empty boxes. In my owner
-                view, each section pairs its message with a next step: "No events yet" comes with
-                Add an event, and "No videos yet" comes with Upload a video. Add an event opens a
-                modal with an image upload, the event name, a short description, the date, start and
-                end times, the location, and a link for tickets or more information. The image
-                upload includes a tip on what to use, such as the venue, a past performance, or an
-                event poster. Once the creator adds the event, a confirmation message appears in the
-                corner of the screen. The upload flow behind Upload a video wasn't designed before
-                the project ended, so it's listed in Future Opportunities. Visitors never see either
-                section empty. Until the creator adds an event or uploads a video, the section
-                doesn't appear on the public profile at all, so empty boxes don't make a new
-                creator's page look unfinished.
+                comes with Add a gear. The live version left most empty sections without an action,
+                or with a note that the feature was coming soon.
               </p>
               <p>
                 The public view needed a different answer. A visitor can't fill in someone else's
-                profile, so an empty public profile shows a single solid container with no prompt.
+                profile, so an empty public profile shows a single solid container with no prompt,
+                and sections like events and videos stay hidden until the creator adds something.
                 All four visitor actions stay above it, so a visitor can still collaborate with,
-                follow, message, or share a creator who hasn't uploaded anything yet. On the live
-                product, a profile like that left Follow as the only working action, because
-                Collaborate didn't do anything yet.
+                follow, message, or share a creator who hasn't uploaded anything yet.
               </p>
               <div class="row cols-2 media">
                 <div>
@@ -998,60 +894,6 @@
                   </figure>
                 </div>
               </div>
-              <figure>
-                <button type="button" class="shot">
-                  <span class="visually-hidden">Enlarge image: </span>
-                  <img
-                    src="../../images/leep-audio/live-owner-empty-sections.webp"
-                    width="1188"
-                    height="584"
-                    alt='Three empty boxes on the live profile: "No press coverage yet" with a link to add it in Edit Profile, "No upcoming events, events feature coming soon," and "No videos yet, video uploads coming soon"'
-                    class="solid"
-                    loading="lazy"
-                  />
-                </button>
-                <figcaption>
-                  Live on Leep: Owner view of the Press Coverage, Upcoming Events, and Videos
-                  sections
-                </figcaption>
-              </figure>
-              <div class="row cols-2 media">
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/add-event-modal.webp"
-                        width="980"
-                        height="817"
-                        alt="Add an Event form with an image upload and tip, event name, description, date, start and end times, location, a link for more information, and Cancel and Add buttons"
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>Add an event modal, opened from the owner view</figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/add-event-confirmation.webp"
-                        width="1280"
-                        height="907"
-                        alt='Dimmed owner profile with a message in the bottom right corner reading "Event has been added!"'
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>
-                      After adding an event, the confirmation message "Event has been added!"
-                      appears at the bottom right.
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
               <div class="row cols-2 mixed">
                 <div>
                   <h3>Separating availability from status</h3>
@@ -1128,25 +970,13 @@
                 marker plus text, so it reads as a state and not an input. When availability is off,
                 the public view leaves the line out rather than showing a negative badge.
               </p>
-              <h3>Building on Leep's featured tracks, not replacing them</h3>
+              <h3>Featured tracks, sharing, and the story card</h3>
               <p>
-                Leep's live profile already let creators manage their featured tracks. A Manage
-                button in the Featured Tracks header opened a modal where they could choose which
-                tracks to showcase. But the modal could only pick from tracks already in My Music.
-                To add something new, a creator had to leave their profile, upload the track in the
-                My Music tab, and come back.
-              </p>
-              <p>
-                I kept the existing feature and its name so it would still feel like Leep. After
-                reviewing my second round of low-fidelity wireframes, the client asked that creators
-                be able to manage and upload tracks right from the profile. So the Manage Featured
-                Tracks modal now offers two paths, Select a track or Upload a track. Upload a track
-                hands off to the Stream 2 upload flow, so My Music stays the source of truth and
-                there's no separate profile version of the upload.
-              </p>
-              <p>
-                I also made the three-track limit visible. The section shows a count, such as "0 of
-                3 featured tracks," so creators know where they stand before they open the modal.
+                <strong>Featured tracks.</strong> I kept Leep's existing feature and its name so it
+                would still feel like Leep. But the live modal could only pick from tracks already
+                in My Music. The client asked that creators be able to manage and upload tracks
+                right from the profile, so the redesigned modal offers two paths, Select a track or
+                Upload a track.
               </p>
               <div class="row cols-2 media">
                 <div>
@@ -1187,12 +1017,11 @@
                 </div>
               </div>
               <p>
-                Featured Collaborations has its own modal, Manage Featured Collaboration Tracks. A
-                collaboration is work made with another creator, so it can't come from uploading a
-                file. The modal only lists collaborations the creator has already worked on. The
-                creator checks the ones to feature, and the Add button appears once at least one is
-                selected. When the section is empty, it also offers Browse Collaborations, so a
-                creator with nothing to feature still has a next step.
+                <strong>Sharing.</strong> The client confirmed that creators and label contacts
+                treat a profile like an EPK, an electronic press kit, which made sharing a core
+                flow. I designed one share modal for two scopes: a single song, or the whole
+                featured set. The recipient doesn't land on the full profile. The link opens a
+                compact player instead.
               </p>
               <div class="row cols-2 media">
                 <div>
@@ -1200,152 +1029,16 @@
                     <button type="button" class="shot">
                       <span class="visually-hidden">Enlarge image: </span>
                       <img
-                        src="../../images/leep-audio/live-collaborations-tab.webp"
-                        width="1202"
-                        height="1233"
-                        alt='Live owner profile for Karstelle with the Collaborations tab selected and the message "Collaborations view coming soon"'
+                        src="../../images/leep-audio/share-track-modal.webp"
+                        width="1120"
+                        height="996"
+                        alt='Share the Track window over a dimmed profile, with a player preview of "Bette Davis Eyes," icons for TikTok, YouTube, Instagram, SoundCloud, Facebook, and email, a share link, and embed code'
                         class="solid"
                         loading="lazy"
                       />
                     </button>
                     <figcaption>
-                      Live on Leep: The Collaborations tab reads "Collaborations view coming soon."
-                    </figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/manage-collaborations-modal.webp"
-                        width="912"
-                        height="936"
-                        alt='Manage Featured Collaboration Tracks window with two checked tracks, "Bette Davis Eyes" and "What is Life," above a gold Add button'
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>Redesigned modal with collaboration tracks to select.</figcaption>
-                  </figure>
-                </div>
-              </div>
-              <h3>One share component for two jobs</h3>
-              <p>
-                Early on, the client confirmed that creators and label contacts treat a profile like
-                an EPK, an electronic press kit that gets passed along as a set of someone's best
-                work. That made sharing a core flow, not an extra feature.
-              </p>
-              <p>
-                I designed one share modal with a swappable title, link, and preview, used at two
-                scopes:
-              </p>
-              <ul>
-                <li>
-                  <strong>Share the Track</strong>, from the share icon on a track card, sends one
-                  song.
-                </li>
-                <li>
-                  <strong>Share All Tracks</strong>, from the Featured Tracks header, opens Share
-                  Featured Tracks and sends the featured set.
-                </li>
-              </ul>
-              <p>
-                Both versions include a player preview, social destinations, a share link, and embed
-                code for creators with their own website. The recipient doesn't land on the full
-                profile. The link opens a compact player in a new tab. For a featured set, arrows
-                and a "1 of 3" counter let them move through each track. I checked this against how
-                Leep's live collection links already behave, so the design matches what a recipient
-                actually receives.
-              </p>
-              <figure>
-                <button type="button" class="shot">
-                  <span class="visually-hidden">Enlarge image: </span>
-                  <img
-                    src="../../images/leep-audio/share-track-modal.webp"
-                    width="1120"
-                    height="996"
-                    alt='Share the Track window over a dimmed profile, with a player preview of "Bette Davis Eyes," icons for TikTok, YouTube, Instagram, SoundCloud, Facebook, and email, a share link, and embed code'
-                    class="solid"
-                    loading="lazy"
-                  />
-                </button>
-                <figcaption>
-                  Share an individual track from the share icon on a track card
-                </figcaption>
-              </figure>
-              <div class="row cols-2 media">
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/single-player-tab.webp"
-                        width="1280"
-                        height="910"
-                        alt='Browser tab that is empty except for a small music player for "Bette Davis Eyes" at the top center'
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>
-                      After clicking "Open player in a new tab," a music player for a single track
-                      opens in a new tab. It is the same player that creators can put on a website.
-                    </figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/single-player.webp"
-                        width="554"
-                        height="174"
-                        alt='Music player with album art for "Bette Davis Eyes" by Kim Carnes, a play button, a progress bar at 0:00 of 3:45, volume, and a "Listen on Leep" link'
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>A close up of the single player</figcaption>
-                  </figure>
-                </div>
-              </div>
-              <figure>
-                <button type="button" class="shot">
-                  <span class="visually-hidden">Enlarge image: </span>
-                  <img
-                    src="../../images/leep-audio/share-track-modal.webp"
-                    width="1120"
-                    height="996"
-                    alt='Share the Track window over a dimmed profile, with a player preview of "Bette Davis Eyes," icons for TikTok, YouTube, Instagram, SoundCloud, Facebook, and email, a share link, and embed code'
-                    class="solid"
-                    loading="lazy"
-                  />
-                </button>
-                <figcaption>
-                  Share all three featured tracks from Share All Tracks in the Featured Tracks
-                  header.
-                </figcaption>
-              </figure>
-              <div class="row cols-2 media">
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/set-player-tab.webp"
-                        width="1280"
-                        height="910"
-                        alt="Browser tab that is empty except for a small music player at the top center, with arrows and a 1 of 3 counter"
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>
-                      After clicking "Open player in a new tab," the featured set opens in a new
-                      tab. Arrows and a "1 of 3" counter let the recipient move through each track.
-                      It is also the same player that creators can put on a website.
+                      Share an individual track from the share icon on a track card
                     </figcaption>
                   </figure>
                 </div>
@@ -1368,36 +1061,16 @@
                   </figure>
                 </div>
               </div>
-              <h3>A story card that stays display only</h3>
               <p>
-                The story card represents a creator on Discovery pages, which belong to Stream 1.
-                Jelena's page already has its own primary action, so I designed the card as a
-                display component that drops into her page without competing with it. The card never
-                shows owner controls in any state.
-              </p>
-              <p>
-                Inside the card, <strong>Follow</strong> is the primary action, in gold. The card's
-                job is to turn someone browsing into a follower, and the full collaboration request
-                belongs on the profile. That gave me a rule I wrote into the design system:
+                <strong>Story card.</strong> The card represents a creator on Discovery pages, which
+                Jelena owns, so it never shows owner controls. Follow is its primary action, because
+                the card's job is to turn someone browsing into a follower. That gave me a rule I
+                wrote into the design system:
                 <strong
                   >each component has one primary action, chosen by what that surface exists to
                   do.</strong
                 >
                 On the profile it's Collaborate. On the card it's Follow.
-              </p>
-              <p>
-                The card's media slot shows the creator's first featured track, in the order they
-                set on their profile, so the profile stays the single source of truth. When there's
-                no track, the card shows "No tracks yet" with no action. This is the one empty state
-                in my work that deliberately has no next step, because the card is a display piece
-                on another stream's page. I left the action out of that container on purpose, so
-                "nothing here yet" on the card looks different from "add something here" on the
-                profile, where every empty container carries a gold action. Follow stays on the
-                empty card, so a visitor can still act on a creator who hasn't uploaded anything.
-              </p>
-              <p>
-                I built eight variants covering every combination of availability on or off, Follow
-                or Following, and empty or populated media.
               </p>
               <figure>
                 <button type="button" class="shot">
@@ -1423,168 +1096,46 @@
                 off, but I hadn't watched anyone use the page. So I built an interactive prototype
                 in Figma and tested it with three participants.
               </p>
-              <h3>Planning the test around open decisions</h3>
+              <h3>Seven tasks, three participants, 34 findings</h3>
               <p>
-                I wrote one research objective for each decision I hadn't yet tested with users:
+                I wrote one research objective for each decision I hadn't yet tested with users,
+                then turned them into seven tasks. Visitor tasks came first, because once someone
+                has seen the page as its owner, they can't go back to seeing it as a stranger. You
+                can read the
+                <a
+                  target="_blank"
+                  rel="noopener"
+                  href="https://docs.google.com/document/d/1H-X2PqLAKv8A7U_o0H4fJWuzyTCgV6Grl2OR7G6UC3E/edit?usp=sharing"
+                  >testing plan<span class="visually-hidden"> (opens in new tab)</span></a
+                >
+                and
+                <a
+                  target="_blank"
+                  rel="noopener"
+                  href="https://docs.google.com/document/d/1c-yTJgRqFw2jUwoWnizHuLgm_ZwEnXRqf9D4i0FcfhM/edit?tab=t.0"
+                  >script<span class="visually-hidden"> (opens in new tab)</span></a
+                >.
               </p>
-              <ol>
-                <li>
-                  Can a visitor act on a creator they've just found, and finish a collaboration
-                  request?
-                </li>
-                <li>
-                  Does the availability indicator read as a status, both when it's on and when it's
-                  off?
-                </li>
-                <li>
-                  Does a public profile with nothing on it still give a visitor a reason to act?
-                </li>
-                <li>Does a new creator with nothing uploaded know what to do first?</li>
-                <li>
-                  Can an owner tell the difference between managing one item and managing a set?
-                </li>
-                <li>
-                  Can a creator share their work at the right scope, and do they understand what the
-                  recipient will receive?
-                </li>
-              </ol>
               <p>
-                These became seven tasks, run in an order that protected the results. Visitor tasks
-                came first, because once someone has seen the page as its owner, they can't go back
-                to seeing it as a stranger. Sharing one track came before sharing the featured set,
-                so I could tell whether people found the set option on its own or just repeated what
-                they'd done a minute earlier.
+                I ran three moderated sessions from 19 to 21 October 2026, in person and over
+                Discord. The participants, called Jordan, Priya, and Devon here, were all household
+                members, so I planned for two limits. People you live with tend to soften criticism,
+                so I recorded
+                <a
+                  target="_blank"
+                  rel="noopener"
+                  href="https://docs.google.com/document/u/0/d/1VUfhjyfQ7dPQT6t135Yq6Gd0rn6_zgJkju7906ZI0ds/edit"
+                  >what participants did<span class="visually-hidden"
+                    >: usability testing answers (opens in new tab)</span
+                  ></a
+                >, not just what they said. And they could show me whether a control was findable,
+                but not how working musicians want to be represented, so I only acted on
+                usability-level findings.
               </p>
-              <ol>
-                <li>Collaborate with a creator and send a request</li>
-                <li>Read a story card, then a second card with availability off</li>
-                <li>React to a public profile with nothing on it</li>
-                <li>Set up a brand-new profile as its owner</li>
-                <li>Remove a featured track and change the featured collaborations</li>
-                <li>Share one song with a friend</li>
-                <li>Share your best work as a set</li>
-              </ol>
-              <div class="row cols-2 media">
-                <div>
-                  <figure>
-                    <a
-                      class="shot"
-                      href="https://docs.google.com/document/d/1H-X2PqLAKv8A7U_o0H4fJWuzyTCgV6Grl2OR7G6UC3E/edit?usp=sharing"
-                      target="_blank"
-                      rel="noopener"
-                      ><span class="visually-hidden">Open in Google Docs: </span
-                      ><img
-                        src="../../images/leep-audio/testing-plan.webp"
-                        width="812"
-                        height="1051"
-                        alt="First page of the usability testing plan for Stream 4: Identity and Standing, Creator Profile and Story Card, beginning with the background section"
-                        class="solid"
-                        loading="lazy"
-                      /><span class="visually-hidden"> (opens in new tab)</span></a
-                    >
-                    <figcaption>Usability Testing Plan</figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <figure>
-                    <a
-                      class="shot"
-                      href="https://docs.google.com/document/d/1c-yTJgRqFw2jUwoWnizHuLgm_ZwEnXRqf9D4i0FcfhM/edit?tab=t.0"
-                      target="_blank"
-                      rel="noopener"
-                      ><span class="visually-hidden">Open in Google Docs: </span
-                      ><img
-                        src="../../images/leep-audio/testing-script.webp"
-                        width="813"
-                        height="1052"
-                        alt="First page of the usability testing script, with a two-minute introduction, a three-minute warm-up, and the start of Task 1, visitor acting on a creator"
-                        class="solid"
-                        loading="lazy"
-                      /><span class="visually-hidden"> (opens in new tab)</span></a
-                    >
-                    <figcaption>Usability Testing Script</figcaption>
-                  </figure>
-                </div>
-              </div>
-              <div class="row cols-2 mixed">
-                <div>
-                  <h3>Who I tested with, and what that sample could prove</h3>
-                  <p>
-                    I ran three moderated sessions from 19 to 21 October 2026, in person and over
-                    Discord. Each one took 40 to 45 minutes, and a session could be split across two
-                    sittings if a participant got tired. The participants are referred to by
-                    pseudonyms:
-                  </p>
-                  <ul>
-                    <li><strong>Jordan</strong> maintains professional profiles elsewhere</li>
-                    <li><strong>Priya</strong> has no music industry context at all</li>
-                    <li><strong>Devon</strong> makes music as a hobbyist</li>
-                  </ul>
-                  <p>All three were household members, so I planned for two limits up front.</p>
-                  <p>
-                    The
-                    <a
-                      target="_blank"
-                      rel="noopener"
-                      href="https://docs.google.com/document/u/0/d/1VUfhjyfQ7dPQT6t135Yq6Gd0rn6_zgJkju7906ZI0ds/edit"
-                      >first<span class="visually-hidden"> limit: usability testing answers</span
-                      ><span class="visually-hidden"> (opens in new tab)</span></a
-                    >
-                    was <strong>politeness</strong>. People you live with tend to soften criticism.
-                    To work around that, I recorded what participants did, not just what they said:
-                    their first click, every control they considered and rejected, and whether they
-                    finished or abandoned each modal.
-                  </p>
-                  <p>
-                    The
-                    <a
-                      target="_blank"
-                      rel="noopener"
-                      href="https://docs.google.com/document/u/0/d/1WlMr0esCHoTvJ-CCzhxlDc4bMNQMstXWwcjOdVAluWU/edit"
-                      >second<span class="visually-hidden"> limit: Research Report</span
-                      ><span class="visually-hidden"> (opens in new tab)</span></a
-                    >
-                    was <strong>what three non-musicians can and can't tell you</strong>. They can
-                    show whether a control is findable, whether a label means what I intended, and
-                    whether an empty state suggests a next step. They can't tell me how working
-                    musicians want to be represented. I tagged every finding as usability level or
-                    need level, and only acted on usability-level findings. Need-level decisions,
-                    like treating the profile as an EPK and the three-track featured limit, stayed
-                    grounded in what the client had confirmed.
-                  </p>
-                </div>
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/testing-script-task-7.webp"
-                        width="813"
-                        height="1053"
-                        alt="Script page for Task 7, the shared player for all tracks. It has the prompt, the intended path through Share All Tracks, two tables matching what participants do to what it means, and three follow-up questions"
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>Task 7 from Usability Testing Script</figcaption>
-                  </figure>
-                </div>
-              </div>
-              <h3>Turning three sessions of notes into decisions</h3>
               <p>
                 I didn't want one memorable comment to outweigh a pattern, so I counted before I
-                interpreted anything. I logged 34 findings in a tally and applied one rule:
-              </p>
-              <ul>
-                <li><strong>3 of 3 participants:</strong> a change</li>
-                <li><strong>2 of 3:</strong> a candidate change</li>
-                <li><strong>1 of 3:</strong> a note</li>
-              </ul>
-              <p>
-                I also tagged each finding as either <strong>mine</strong> (introduced by my
-                redesign) or <strong>inherited</strong> (carried over from the live product). That
-                kept problems with existing Leep features from being counted as failures of my
-                design, and it made my own mistakes impossible to hide.
+                interpreted anything. A finding from all three participants became a change, two of
+                three a candidate change, and one of three a note.
               </p>
               <figure>
                 <button type="button" class="shot">
@@ -1702,14 +1253,11 @@
                 </div>
               </div>
               <h3>Three more changes everyone pointed to</h3>
-              <ol start="1">
+              <ol>
                 <li>
-                  <strong>"Coming Soon" was a client decision that testing put to the test.</strong>
-                  In my audit, I flagged the live profile's "coming soon" tabs as a problem because
-                  they made a new creator's page look unfinished, so my first public zero state left
-                  the phrase out. The client asked for it back, and my high-fidelity profile reads
-                  "Profile Information Coming Soon." Testing then gave us evidence on the decision:
-                  all three participants read the phrase as the website talking, not the creator.
+                  <strong>"Coming Soon" sounded like the website talking, not the creator.</strong>
+                  I had flagged the phrase in my audit and left it out, but the client asked for it
+                  back to show visitors that more is on the way. All three participants misread it.
                   Jordan put it best:
                 </li>
               </ol>
@@ -1717,125 +1265,25 @@
                 "Coming Soon sounds like somebody's working on it, and I'd bet nobody is."
               </blockquote>
               <p>
-                The client wanted to show visitors that more is on the way. My recommendation keeps
-                that message but fixes the misreading. The new copy describes the present and puts
-                the creator in it, for example "VELA hasn't added profile details yet." The
-                five-week project ended before I could iterate on the high-fidelity screens or share
-                the findings with the client. So this change and the other four are recorded as
-                recommendations in Future Opportunities. In the meantime the page still works,
-                because the four visitor actions above the empty container already tested well.
+                My recommendation keeps the client's message but puts the creator in it, for example
+                "VELA hasn't added profile details yet."
               </p>
               <ol start="2">
                 <li>
-                  <strong>The shared player didn't say who sent it.</strong> A creator sharing their
-                  featured set is using it to represent themselves, but the player only showed the
-                  track title and the original artist. Jordan noticed without being asked:
+                  <strong>The shared player didn't say who sent it.</strong> It only showed the
+                  track title and the original artist, so I recommended adding the creator's name
+                  and avatar.
                 </li>
-              </ol>
-              <blockquote>
-                "Where am I? It says the song title and the artist, and that's not me."
-              </blockquote>
-              <p>
-                Priya and Devon raised the same gap when asked. I recommended adding the creator's
-                name and avatar to the player.
-              </p>
-              <ol start="3">
                 <li>
                   <strong>A sent request disappeared.</strong> After the confirmation toast cleared,
-                  nothing on the profile showed that a request was waiting. None of the three could
-                  tell how they'd know whether the creator had seen it or answered. I recommended a
-                  pending state on the Collaborate button after a request is sent.
+                  nothing on the profile showed that a request was waiting, so I recommended a
+                  pending state on the Collaborate button.
                 </li>
               </ol>
-              <div class="row cols-3 media">
-                <div>
-                  <figure class="tall">
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/public-profile-full.webp"
-                        width="1121"
-                        height="2048"
-                        alt="Full redesigned public profile for VELA. The identity block and gold Collaborate button come first, then three featured tracks, two featured collaborations, milestones, and setup"
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>Public view of the profile</figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <figure class="tall">
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/share-track-modal-full-page.webp"
-                        width="1120"
-                        height="2048"
-                        alt="Full public profile, dimmed, with the Share the Track window open in the center"
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>
-                      After clicking the share icon on one of the tracks, a modal to share the track
-                      pops up.
-                    </figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <figure>
-                    <button type="button" class="shot">
-                      <span class="visually-hidden">Enlarge image: </span>
-                      <img
-                        src="../../images/leep-audio/single-player-tab.webp"
-                        width="1280"
-                        height="910"
-                        alt='Browser tab that is empty except for a small music player for "Bette Davis Eyes" at the top center'
-                        class="solid"
-                        loading="lazy"
-                      />
-                    </button>
-                    <figcaption>
-                      After clicking "Open player in a new tab", the music player shows up in a new
-                      tab. It is the same player creators can use to put on their website.
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-              <h3>Candidate changes worth a second look</h3>
               <p>
-                Ten candidate changes came from two of the three participants. The clearest was the
-                heading on the request modal, "What are you interested in?", above a list of skills.
-                Priya read the chips as the creator's skills and tapped almost all of them: "I don't
-                know which ones matter, so I'll just tap most of them." Jordan read them as the
-                skills he'd bring. Devon read them as intended but said he could see someone taking
-                them the other way. Three people gave three readings, so the heading needs to say
-                whose skills these are.
-              </p>
-              <p>Other candidate changes included:</p>
-              <ul>
-                <li>Explaining Open Stems, which is wording inherited from the live product</li>
-                <li>
-                  Showing why a track can appear in both Featured Tracks and Featured
-                  Collaborations, so it doesn't look like a duplicate
-                </li>
-                <li>Moving the availability toggle closer to where its result shows up</li>
-                <li>Making Share easier to find in a crowded action row</li>
-                <li>Confirming in the modal that unfeaturing a track doesn't delete it</li>
-              </ul>
-              <h3>What I chose not to act on</h3>
-              <p>
-                Two of three participants said they wouldn't follow a creator who had no music.
-                That's a real reaction, but it's a need-level claim about behaviour, and three
-                non-musicians can't support it. I recorded it in the research report as a question
-                for Leep to explore with working musicians, instead of turning it into a design
-                change.
-              </p>
-              <p>
-                Two states weren't covered by the prototype at all: Featured Collaborations at 3 of
-                3, and the collaboration modal for a creator with no collaborations yet. I recorded
-                both as open items in Future Opportunities.
+                Ten more candidate changes came from two of the three participants. The heading on
+                the request modal also needed another look, because each participant read it a
+                different way. I recorded these to test again instead of treating them as confirmed.
               </p>
             </section>
             <div class="divider">
@@ -1843,7 +1291,7 @@
             </div>
             <section class="part" aria-labelledby="reflection">
               <h2 id="reflection">Reflection</h2>
-              <h3>What insights did you learn from this project?</h3>
+              <h3>Lessons from this project</h3>
               <p>
                 <strong>Testing can settle a disagreement that opinion can't.</strong> My audit said
                 "coming soon" made a new creator's page look unfinished. The client wanted it kept,
@@ -1861,26 +1309,12 @@
                 own, the way a user will actually come across it.
               </p>
               <p>
-                <strong>Watch what people do, not just what they say.</strong> Testing with people I
-                live with meant politeness was a real risk. Their first click, the controls they
-                hovered over and moved away from, and whether they finished each modal told me more
-                than any rating would have. The hardest part was not stepping in when someone I know
-                got stuck. A task I rescue produces no data.
-              </p>
-              <p>
-                <strong>Count before you interpret.</strong> Tallying every finding and tagging it
-                as mine or inherited kept me honest in both directions. Leep's existing features
-                weren't counted against my design, and my own mistakes, like the red toggle and the
-                missing pending state after a request, couldn't hide behind problems I didn't
-                create.
-              </p>
-              <p>
                 <strong>Naming a dependency isn't the same as assigning ownership.</strong> Our
                 briefs described how work flowed between streams, but nobody owned the featured list
                 that two streams could change. That one shared object caused more back and forth
                 than any design decision.
               </p>
-              <h3>What would you do differently?</h3>
+              <h3>What I’d do differently</h3>
               <p>
                 <strong>Test earlier, so there's time to act on the results.</strong> I tested the
                 high-fidelity prototype at the end of the project, and the five weeks ran out before
@@ -1890,200 +1324,46 @@
                 could confirm the fixes.
               </p>
               <p>
-                <strong>Map shared objects with the other streams in Week 1.</strong> I found the
-                Featured Tracks overlap in our last meeting, when it was too late to design it
-                together. Now I'd sit down with the designers of neighbouring streams in the first
-                week, list every object more than one surface can change, and agree on an owner for
-                each.
-              </p>
-              <p>
-                <strong>Design every state, including the unlikely ones.</strong> Two states never
-                made it into the prototype: Featured Collaborations at 3 of 3, and the collaboration
-                modal for a creator with no collaborations. The second is the likeliest state for a
-                new creator, which is exactly who this stream was designed for. I'd build a state
-                checklist for each component before prototyping.
-              </p>
-              <p>
                 <strong>Recruit beyond my household, and start earlier.</strong> Three household
                 members gave me solid usability findings, but they couldn't tell me how working
                 musicians want to be represented. I'd ask the client in Week 1 for access to a few
                 beta users, since recruiting takes longer than any other part of testing.
-              </p>
-              <p>
-                <strong>Ask for the current component library at kickoff.</strong> The components I
-                inherited were carried over from a previous team, not taken from the live build, so
-                I rebuilt several of them by studying the beta. Asking for the current set on day
-                one would have saved those hours for design work.
               </p>
             </section>
             <section class="part" aria-labelledby="next-steps">
               <h2 id="next-steps">Future Opportunities</h2>
               <p>
                 The five-week project ended before I could iterate on the high-fidelity screens or
-                share my testing results with Leep. These are the changes I recommend, in priority
-                order. The strength of each recommendation matches the evidence behind it, so
-                changes found by all three participants come first.
+                share my testing results with Leep. These are the changes I'd make first. All three
+                participants pointed to them:
               </p>
-              <h3>1. Priority changes</h3>
+              <ol>
+                <li>
+                  <strong>Give "off" a visible state.</strong> Show a quiet unavailable state on the
+                  story card and public profile, instead of leaving the line out.
+                </li>
+                <li>
+                  <strong>Make the owner's availability toggle readable when off.</strong> Use a
+                  neutral colour, with the label and the knob position always agreeing.
+                </li>
+                <li>
+                  <strong>Rewrite "Profile Information Coming Soon" in the creator's voice.</strong>
+                  Describe the present, and put the creator in it.
+                </li>
+                <li>
+                  <strong>Put the creator on the shared player.</strong> Adding their name and
+                  avatar would make the player work as the EPK the client described.
+                </li>
+                <li>
+                  <strong>Show that a collaboration request is pending.</strong> The visitor would
+                  know it went through and wouldn't send a duplicate.
+                </li>
+              </ol>
               <p>
-                The first five were found by all three participants. The last five came from my own
-                review after testing and haven't been tested yet.
-              </p>
-              <ul>
-                <li>
-                  <strong>Give "off" a visible state instead of leaving it blank</strong
-                  ><br />Leaving out the availability line when it was off was the one decision
-                  testing overturned. In Discovery, visitors see one card at a time, so a missing
-                  line gives them nothing to compare against. I recommend a quiet, visible
-                  unavailable state on the story card and the public profile, styled so it reads as
-                  information and not as a warning.
-                </li>
-                <li>
-                  <strong>Make the owner's availability toggle readable when off</strong><br />The
-                  red off state read as an error, and the knob position read as "on" even when the
-                  label said "Not open to collaborate." A neutral off colour, with the label and the
-                  knob position always agreeing, would fix both problems.
-                </li>
-                <li>
-                  <strong>Rewrite "Profile Information Coming Soon" in the creator's voice</strong
-                  ><br />The client asked for this phrase to show visitors that more is on the way.
-                  I'd keep that intent but change the wording so it describes the present, for
-                  example "VELA hasn't added profile details yet." The four visitor actions above it
-                  already worked, so only the copy needs to change.
-                </li>
-                <li>
-                  <strong>Put the creator on the shared player</strong><br />A creator sharing their
-                  featured set is using the player to represent themselves, but it only shows the
-                  track title and the original artist. Adding the creator's name and avatar would
-                  make the player work as the EPK the client described.
-                </li>
-                <li>
-                  <strong>Show that a collaboration request is pending</strong><br />Once the
-                  confirmation toast cleared, nothing on the profile showed a request was waiting. I
-                  recommend a pending state on the Collaborate button after a request is sent, so
-                  the visitor knows it went through and doesn't send a duplicate.
-                </li>
-                <li>
-                  <strong
-                    >Rename Share All Tracks on the Featured Collaborations section to Share All
-                    Collaborations</strong
-                  ><br />The Featured Collaborations section reuses the "Share All Tracks" label
-                  from Featured Tracks, and the modal it opens is titled "Share Featured Tracks." So
-                  a visitor who wants to send a creator's collaborations clicks a button labelled
-                  tracks and opens a modal that also says tracks. Changing both to "Share All
-                  Collaborations" makes the label match what's being shared, and it completes the
-                  matched pair already in my CTA component set. I caught this in my own review after
-                  testing, not through participants, so it's a label fix rather than a tested
-                  finding.
-                </li>
-                <li>
-                  <strong>Use the set title on the Share Featured Tracks modal</strong><br />The
-                  share component was designed as one modal with a swappable title, link, and
-                  preview. In my file, the modal that opens from Share All Tracks still carries the
-                  single-track title, "Share the Track." The set version should read "Share Featured
-                  Tracks," so the title matches the scope the visitor chose. The swap didn't make it
-                  into the high-fidelity screens before the project ended, so it stays a
-                  recommendation rather than a finished state.
-                </li>
-                <li>
-                  <strong>Populate the paginated player with three different tracks</strong
-                  ><br />All three states of the paginated player show the same song, "Bette Davis
-                  Eyes" by Kim Carnes, because I built the prototype from one sample track. The
-                  counter and the arrows work, but a recipient paging from 1 of 3 to 3 of 3 sees the
-                  same track each time, which hides what the pagination is doing. Each state should
-                  carry a different featured track so the set reads as a set. This is a prototype
-                  content fix, so it should be in place before the next round of testing.
-                </li>
-                <li>
-                  <strong>Bring back Press Coverage</strong><br />The live profile has a Press
-                  Coverage section that reads "No press coverage yet" with a link to "Add press
-                  coverage in Edit Profile." It didn't make it into my high-fidelity profile, and it
-                  belongs back on the page. Press is one of the strongest things a creator can show
-                  in an EPK, and the client confirmed that creators use the profile as one. I'd add
-                  it near Upcoming Events and Videos and use the same rule as those sections. The
-                  owner sees "No press coverage yet" with an Add press coverage action. The section
-                  stays hidden on the public profile until the creator adds something. It wasn't in
-                  the prototype, so it should be tested in the next round.
-                </li>
-                <li>
-                  <strong>Design the Upload a video flow</strong><br />The Videos section gives
-                  owners an Upload a video button, but the modal behind it wasn't designed before
-                  the project ended. It should follow the same pattern as Add an event: a file
-                  upload, a title, a short description, and a confirmation once the video is added.
-                  The section would stay hidden on the public profile until the first video is
-                  uploaded. It wasn't in the prototype, so it should be tested in the next round.
-                </li>
-              </ul>
-              <h3>2. Candidate changes, found by two of three participants</h3>
-              <p>These need another round of testing before I'd treat them as confirmed:</p>
-              <ul>
-                <li>
-                  <strong>Reword the request modal heading.</strong> "What are you interested in?"
-                  gave three readings from three people. The heading should say whose skills the
-                  chips refer to, for example "What would you like help with?"
-                </li>
-                <li>
-                  <strong>Explain Open Stems where it appears.</strong> This wording comes from the
-                  live product, so the fix may belong in Leep's wider design system, not just the
-                  profile.
-                </li>
-                <li>
-                  <strong>Explain why a track can appear in both featured sections,</strong> so it
-                  doesn't look like a duplicate.
-                </li>
-                <li>
-                  <strong>Move the availability toggle closer to where its result appears.</strong>
-                </li>
-                <li>
-                  <strong>Make Share easier to find in the track action row,</strong> where it
-                  currently competes with Like, the diamond, and Give Feedback.
-                </li>
-                <li>
-                  <strong>Confirm in the modal that unfeaturing a track doesn't delete it.</strong>
-                </li>
-                <li>
-                  <strong>Clarify Setup, Milestones, and Experience Level,</strong> including how
-                  Milestones are earned and whether Experience Level is self-set or calculated.
-                </li>
-              </ul>
-              <h3>3. States still to design and test</h3>
-              <p>
-                Three states weren't in the prototype, so I recorded them as open items rather than
-                findings:
-              </p>
-              <ul>
-                <li>
-                  <strong>Featured Collaborations at 3 of 3 capacity.</strong> The populated profile
-                  only had two featured collaborations.
-                </li>
-                <li>
-                  <strong>Manage Featured Collaborations with nothing to select.</strong> This is
-                  the likeliest state for a new creator, and it needs an empty state that points to
-                  Browse Collaborations, since uploading a file can't create a collaboration.
-                </li>
-                <li>
-                  <strong>Upcoming Events with an event added.</strong> The prototype confirms the
-                  event with a message, but the populated event card wasn't designed before the
-                  project ended.
-                </li>
-              </ul>
-              <h3>4. Share the findings with Leep</h3>
-              <p>
-                The first step after this project would be to bring the research report to Leep. The
-                "Coming Soon" finding matters most here. The client and I disagreed about that copy,
-                and testing gave us evidence to make the decision together, not just my opinion
-                against theirs. I'd also pass along the one need-level finding I didn't act on: two
-                of three participants said they wouldn't follow a creator with no music. Three
-                non-musicians can't support a design change, but it's a question worth exploring
-                with Leep's real users.
-              </p>
-              <h3>5. Test with working musicians</h3>
-              <p>
-                My participants could show me whether controls were findable and labels were clear,
-                but not how musicians want to be represented. The next round of testing should
-                include working musicians, ideally Leep's own beta users. That would test the
-                need-level questions this round couldn't answer, like whether availability changes
-                who reaches out, and whether Open Stems means something to a producer.
+                After that, I'd design the pieces that never made it into the prototype, such as the
+                Upload a video flow and the empty state for featured collaborations, and bring back
+                Press Coverage. Then I'd share the research report with Leep and run the next round
+                with working musicians, ideally Leep's own beta users.
               </p>
             </section>
           </div>
